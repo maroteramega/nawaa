@@ -1,18 +1,19 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>نواة | معمل العلوم مع مستر ياسين</title>
-<meta name="description" content="نواة: معمل علوم وفيزياء أونلاين. جرّب تركيب المركبات، استكشف الكورسات في جدول دوري، وكلّم المدرس على واتساب. نموذج تجريبي للعرض.">
-<meta property="og:title" content="نواة | معمل العلوم">
-<meta property="og:description" content="تعلّم Science و Combined Science و Physics بالتجربة. نموذج تجريبي.">
+<title>Nawaa | Science lab with Mr Yassin</title>
+<meta name="description" content="Nawaa: an online science lab. Build compounds, explore the courses in a course table, and message the teacher on WhatsApp. Demo build.">
+<meta property="og:title" content="Nawaa | Science lab">
+<meta property="og:description" content="Learn Science, Combined Science and Physics by doing. Demo build.">
 <meta name="theme-color" content="#f5f6f8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23ff5a1f'/%3E%3Ctext x='50' y='70' font-size='56' font-weight='900' font-family='Arial' fill='%2314110f' text-anchor='middle'%3ENa%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230f6b62'/%3E%3Ctext x='50' y='68' font-size='44' font-weight='700' font-family='Arial' fill='%23ffffff' text-anchor='middle'%3ENa%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
+
 :root{
 --bg:#f5f6f8;--surface:#ffffff;--surface-2:#eef1f6;--ink:#0d1526;--ink-2:#2c3a52;--muted:#5d6b82;
 --line:#e2e7ee;--line-2:#ccd5e1;--navy:#0b1523;--navy-ink:#e9eef5;--navy-mut:#9db0c6;
@@ -39,7 +40,7 @@ html.dark{--bg:#0a1018;--surface:#111a26;--surface-2:#17212f;--ink:#e9eef5;--ink
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{font-family:'Cairo','Segoe UI',Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+body{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
 a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
 main,header,footer,.strip{position:relative;z-index:1}
 .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
@@ -79,7 +80,7 @@ main,header,footer,.strip{position:relative;z-index:1}
 .hero-g{display:grid;grid-template-columns:1.06fr .94fr;gap:44px;align-items:center}
 .tagline{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line-2);border-radius:99px;padding:4px 14px;font-weight:700;font-size:13px;color:var(--ink-2);background:var(--surface)}
 .tagline b{width:7px;height:7px;border-radius:50%;background:var(--acc);display:block}
-h1{font-size:clamp(38px,6.4vw,78px);line-height:1.2;font-weight:800;margin:18px 0 20px;letter-spacing:-1.2px}
+h1{font-size:clamp(32px,4.6vw,58px);line-height:1.16;font-weight:800;margin:16px 0 18px;letter-spacing:-1px}
 h1 .o{color:var(--acc)}
 h1 .h{background:linear-gradient(transparent 74%,var(--acc-soft) 74%);padding:0 2px}
 html.dark h1 .h{background:linear-gradient(transparent 80%,rgba(55,179,165,.28) 80%)}
@@ -270,55 +271,55 @@ html.js .rv.in{opacity:1;transform:none}
 }
 @media(max-width:560px){.tiles{grid-template-columns:repeat(2,1fr)}.els{grid-template-columns:repeat(6,1fr)}.wrap{padding:0 16px}.path{padding-inline-start:48px}.st .dot{inset-inline-start:-42px}.msgs{height:380px;padding:14px}.m{max-width:92%}h1{letter-spacing:-.5px}.qa,.qb{padding:22px}.ch{padding:12px 14px;gap:10px}.ch i{width:38px;height:38px;font-size:15px}.ch small{font-size:10.5px}.chwa{font-size:11.5px;padding:5px 10px}}
 </style>
-<script>document.documentElement.classList.add('js');if(localStorage.getItem('nawaa2_dark')==='1')document.documentElement.classList.add('dark');</script>
+<script>document.documentElement.classList.add('js');if(localStorage.getItem('nawaa3_dark')==='1')document.documentElement.classList.add('dark');</script>
 </head>
 <body>
 <div id="bar"></div><div class="glow" id="glow"></div>
-<div class="demo">نموذج تجريبي (Demo) — الأسماء والأسعار والمحتوى أمثلة للعرض · واتساب 01067763081</div>
+<div class="demo">Demo build — names, prices and copy are placeholders · WhatsApp 01067763081</div>
 
-<nav class="rail" id="rail" aria-label="تنقل">
-  <a href="#home" class="on" aria-label="الرئيسية"><svg viewBox="0 0 24 24"><path d="M3.5 10.6 12 3.6l8.5 7"/><path d="M5.6 9.4V20h12.8V9.4"/></svg><span>الرئيسية</span></a>
-  <a href="#courses" aria-label="الكورسات"><svg viewBox="0 0 24 24"><rect x="3.6" y="3.6" width="7" height="7" rx="1.6"/><rect x="13.4" y="3.6" width="7" height="7" rx="1.6"/><rect x="3.6" y="13.4" width="7" height="7" rx="1.6"/><rect x="13.4" y="13.4" width="7" height="7" rx="1.6"/></svg><span>جدول الكورسات</span></a>
-  <a href="#path" aria-label="رحلة الدرس"><svg viewBox="0 0 24 24"><path d="M6 20V7a3 3 0 0 1 6 0v10a3 3 0 0 0 6 0V5"/></svg><span>رحلة الدرس</span></a>
-  <a href="#quiz" aria-label="التحدي"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.4"/></svg><span>تحدّي سريع</span></a>
-  <a href="#contact" aria-label="تواصل"><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.6L4 21l1.4-4.3A8.5 8.5 0 1 1 20.5 12z"/></svg><span>تواصل</span></a>
+<nav class="rail" id="rail" aria-label="Sections">
+  <a href="#home" class="on" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M3.5 10.6 12 3.6l8.5 7"/><path d="M5.6 9.4V20h12.8V9.4"/></svg><span>Home</span></a>
+  <a href="#courses" aria-label="Courses"><svg viewBox="0 0 24 24"><rect x="3.6" y="3.6" width="7" height="7" rx="1.6"/><rect x="13.4" y="3.6" width="7" height="7" rx="1.6"/><rect x="3.6" y="13.4" width="7" height="7" rx="1.6"/><rect x="13.4" y="13.4" width="7" height="7" rx="1.6"/></svg><span>Courses</span></a>
+  <a href="#path" aria-label="Lesson path"><svg viewBox="0 0 24 24"><path d="M6 20V7a3 3 0 0 1 6 0v10a3 3 0 0 0 6 0V5"/></svg><span>Lesson path</span></a>
+  <a href="#quiz" aria-label="Quiz"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.4"/></svg><span>Quick quiz</span></a>
+  <a href="#contact" aria-label="Contact"><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.6L4 21l1.4-4.3A8.5 8.5 0 1 1 20.5 12z"/></svg><span>Contact</span></a>
 </nav>
 
 <header><div class="wrap top">
-  <a href="#home" class="logo"><i><small>11</small>Na</i><span>نواة</span></a>
-  <div class="tools"><button class="sq" id="dark" aria-label="dark">🌙</button><a href="#contact" class="btn or">كلّمنا</a></div>
+  <a href="#home" class="logo"><i><small>11</small>Na</i><span>Nawaa</span></a>
+  <div class="tools"><button class="sq" id="dark" aria-label="dark">☾</button><a href="#contact" class="btn or">Talk to us</a></div>
 </div></header>
 
 <main>
 <section class="hero" id="home" style="padding-top:20px">
   <div class="wrap hero-g">
     <div>
-      <span class="tagline rv">معمل العلوم · أولى ثانوي وأكتر</span>
-      <h1 class="rv"><span class="o">اتعلم</span><br>العلوم <span class="h">بالتجربة</span></h1>
-      <p class="lead rv">Science و Combined Science و Physics مع مستر ياسين. شرح بالرسم، تجارب، وأسئلة بتتصحح فورًا. جرّب بنفسك في المعمل اللي جنبك الأول.</p>
-      <div class="cta rv"><a href="#courses" class="btn or">استكشف الكورسات ↓</a><a id="waHero" href="#" target="_blank" rel="noopener" class="btn wa">واتساب</a></div>
+      <span class="tagline rv"><b></b>Science lab · Grades 5 to 12</span>
+      <h1 class="rv"><span class="o">Learn</span><br>Science <span class="h">by doing</span></h1>
+      <p class="lead rv">Science, Combined Science and Physics with Mr Yassin. Explained with drawings, virtual experiments and questions marked the moment you answer. Try the lab first.</p>
+      <div class="cta rv"><a href="#courses" class="btn or">Explore courses ↓</a><a id="waHero" href="#" target="_blank" rel="noopener" class="btn wa">WhatsApp</a></div>
     </div>
     <div class="lab rv">
-      <h3>معمل التركيب <em>LAB</em></h3>
-      <p class="s">دوس على العناصر وركّب مركّب. جرّب H + H + O</p>
+      <h3>Molecule lab <em>LAB</em></h3>
+      <p class="s">Tap the elements and build a compound. Try H + H + O</p>
       <div class="els" id="els"></div>
-      <div class="beaker" id="beaker"><div class="ph" id="ph">الكأس فاضية.. ضيف عناصر</div></div>
-      <div class="res" id="res"><span>النتيجة هتظهر هنا</span></div>
-      <div class="mini" id="recipes"><button data-r="H,H,O">ماء</button><button data-r="Na,Cl">ملح</button><button data-r="C,O,O">CO₂</button><button id="clr">امسح</button></div>
+      <div class="beaker" id="beaker"><div class="ph" id="ph">Empty beaker — add elements</div></div>
+      <div class="res" id="res"><span>The result shows here</span></div>
+      <div class="mini" id="recipes"><button data-r="H,H,O">Water</button><button data-r="Na,Cl">Salt</button><button data-r="C,O,O">CO₂</button><button id="clr">Clear</button></div>
     </div>
   </div>
 </section>
 
-<div class="strip" aria-hidden="true"><div><span>H₂O</span><span>E = mc²</span><span>NaCl</span><span>F = m·a</span><span>CO₂</span><span>v = d/t</span><span>ATP</span><span>ΔH</span><span>H₂O</span><span>E = mc²</span><span>NaCl</span><span>F = m·a</span><span>CO₂</span><span>v = d/t</span><span>ATP</span><span>ΔH</span></div></div>
+<div class="strip" aria-hidden="true"><div><span>H₂O</span><span>DNA</span><span>NaCl</span><span>C₆H₁₂O₆</span><span>CO₂</span><span>pH 7</span><span>ATP</span><span>ΔH</span><span>H₂O</span><span>DNA</span><span>NaCl</span><span>C₆H₁₂O₆</span><span>CO₂</span><span>pH 7</span><span>ATP</span><span>ΔH</span></div></div>
 
 <section id="courses">
   <div class="wrap">
     <span class="eyebrow mono rv">// 01 · COURSES</span>
-    <h2 class="rv">جدول الكورسات الدوري</h2>
-    <p class="sub rv">كل مربع كورس. دوس على أي واحد يتفتحلك تفاصيله. الأسعار والأسماء أمثلة للعرض.</p>
+    <h2 class="rv">The course table</h2>
+    <p class="sub rv">Every tile is a course. Tap one to open its details. Prices and names are placeholders.</p>
     <div class="pt">
       <div>
-        <div class="legend rv" id="legend"><button class="on" data-t="all">الكل</button><button data-t="sci"><i style="background:var(--c1)"></i>Science</button><button data-t="comb"><i style="background:var(--c2)"></i>Combined</button><button data-t="phy"><i style="background:var(--c3)"></i>Physics</button></div>
+        <div class="legend rv" id="legend"><button class="on" data-t="all">All</button><button data-t="sci"><i style="background:var(--c1)"></i>Science</button><button data-t="comb"><i style="background:var(--c2)"></i>Combined</button><button data-t="phy"><i style="background:var(--c3)"></i>Physics</button></div>
         <div class="tiles" id="tiles"></div>
       </div>
       <aside class="panel rv" id="panel"></aside>
@@ -329,83 +330,83 @@ html.js .rv.in{opacity:1;transform:none}
 <section id="path">
   <div class="wrap">
     <span class="eyebrow mono rv">// 02 · THE PATH</span>
-    <h2 class="rv">رحلة كل درس</h2>
-    <p class="sub rv">اسحب بالسكرول وشوف الرحلة بتنوّر خطوة خطوة.</p>
+    <h2 class="rv">How every lesson runs</h2>
+    <p class="sub rv">Scroll and the path lights up step by step.</p>
     <div class="path" id="pathBox">
-      <div class="st"><span class="dot">1</span><h4>شرح بالرسم</h4><p>فيديو قصير بيبسّط الفكرة بمثال من الحياة، من غير حفظ.</p></div>
-      <div class="st"><span class="dot">2</span><h4>تجربة افتراضية</h4><p>تجرب بإيدك على الشاشة وتشوف النتيجة قدامك.</p></div>
-      <div class="st"><span class="dot">3</span><h4>تدريب فوري</h4><p>أسئلة بتتصحح على طول مع شرح الإجابة الصح.</p></div>
-      <div class="st"><span class="dot">4</span><h4>تقرير لولي الأمر</h4><p>ملخص دوري بمستواك وتقدمك بيوصل على واتساب.</p></div>
+      <div class="st"><span class="dot">1</span><h4>Drawn explanation</h4><p>A short video that explains the idea with an example from real life, no memorising.</p></div>
+      <div class="st"><span class="dot">2</span><h4>Virtual experiment</h4><p>You run it with your own hands on the screen and see the result in front of you.</p></div>
+      <div class="st"><span class="dot">3</span><h4>Instant practice</h4><p>Questions marked as you answer, with the reasoning for the right answer.</p></div>
+      <div class="st"><span class="dot">4</span><h4>Parent report</h4><p>A short summary of level and progress, sent to the parent on WhatsApp.</p></div>
     </div>
   </div>
 </section>
 
 <section id="quiz">
   <div class="wrap quiz">
-    <div class="qa rv"><span class="eyebrow mono" style="color:#7fd3c6">// 03 · CHALLENGE</span><h2>تحدّي 3 أسئلة</h2><p style="font-weight:700">اختبر نفسك في دقيقة. بتتصحح قدامك على طول، ولو جبت الدرجة النهائية تاخد نجمة ⭐</p></div>
+    <div class="qa rv"><span class="eyebrow mono" style="color:#7fd3c6">// 03 · CHALLENGE</span><h2>Three questions</h2><p>Test yourself in a minute. Marked instantly, with the final score at the end.</p></div>
     <div class="qb rv" id="qb"></div>
   </div>
 </section>
 
 <section id="wall">
   <div class="wrap">
-    <h2 class="rv" style="text-align:center">حيطة الطلبة <span class="mono" style="font-size:16px;color:var(--mut)">(أمثلة)</span></h2>
+    <h2 class="rv" style="text-align:center">Student wall <span class="mono" style="font-size:16px;color:var(--muted)">(samples)</span></h2>
     <div class="wall rv">
-      <div class="note"><p>"الفيزياء كانت كابوس. دلوقتي بحل المسائل لوحدي وأنا مبسوطة."</p><small>ليلى · أولى ثانوي</small></div>
-      <div class="note"><p>"بنك الأسئلة بيصحح فورًا ويشرحلي الغلط. وفّر عليا وقت."</p><small>عمر · تانية ثانوي</small></div>
-      <div class="note"><p>"كولي أمر، التقرير الدوري بيطمني على مستوى ابني."</p><small>أم مازن · ولي أمر</small></div>
+      <div class="note"><p>"Science used to be a nightmare. Now I solve the problems on my own and I actually enjoy it."</p><small>Layla · Grade 10</small></div>
+      <div class="note"><p>"The question bank marks me instantly and explains what I got wrong. It saves me so much time."</p><small>Omar · Grade 11</small></div>
+      <div class="note"><p>"As a parent, the regular report tells me exactly where my son stands."</p><small>Mazen's mum · Parent</small></div>
     </div>
   </div>
 </section>
 
 <section id="faq" style="padding-top:50px">
   <div class="wrap" style="max-width:780px">
-    <h2 class="rv" style="text-align:center">أسئلة شائعة</h2>
+    <h2 class="rv" style="text-align:center">Questions</h2>
     <div class="rv">
-      <details><summary>أشترك إزاي؟</summary><p>كلّمنا على واتساب أو ابعت اسمك في الشات اللي تحت، وهنفعّل حسابك.</p></details>
-      <details><summary>أقدر أشوف الدرس أكتر من مرة؟</summary><p>أيوه، الدروس متاحة طول فترة الاشتراك (نموذج تجريبي، والتفاصيل بيحددها صاحب المنصة).</p></details>
-      <details><summary>ولي الأمر بيتابع إزاي؟</summary><p>بتقارير دورية بتتبعت على واتساب.</p></details>
+      <details><summary>How do I subscribe?</summary><p>Message us on WhatsApp or ask in the chat below, and we activate your account.</p></details>
+      <details><summary>Can I rewatch a lesson?</summary><p>Yes. Lessons stay open for the length of the subscription. This is a demo build, so the terms are placeholders.</p></details>
+      <details><summary>How does a parent follow along?</summary><p>A short progress report is sent on WhatsApp every week.</p></details>
     </div>
   </div>
 </section>
 
 <section id="contact">
   <div class="wrap">
-    <div style="text-align:center"><span class="eyebrow mono rv" style="text-align:center">// 04 · CONTACT</span><h2 class="rv">اسأل أي حاجة</h2><p class="sub rv" style="margin-inline:auto">شات مفتوح: اكتب سؤالك عن الكورسات أو الأسعار أو المواعيد وهيرد عليك فورًا. اكتب براحتك من غير اختيارات جاهزة.</p></div>
+    <div style="text-align:center"><span class="eyebrow mono rv" style="text-align:center">// 04 · CONTACT</span><h2 class="rv">Ask anything</h2><p class="sub rv" style="margin-inline:auto">An open chat: type any question about the courses, prices or schedule and get an answer. Type freely, there are no fixed steps.</p></div>
     <div class="chat rv" id="chatCard">
       <div class="ch">
-        <i>ن</i>
-        <div><b>مساعد نواة</b><small><span class="live"></span>متاح · ردود آلية (نموذج تجريبي)</small></div>
-        <a class="chwa" id="chatWa" href="#" target="_blank" rel="noopener">كمّل على واتساب</a>
+        <i>N</i>
+        <div><b>Nawaa assistant</b><small><span class="live"></span>Online · automated replies (demo)</small></div>
+        <a class="chwa" id="chatWa" href="#" target="_blank" rel="noopener">Continue on WhatsApp</a>
       </div>
       <div class="msgs" id="msgs" aria-live="polite"></div>
       <div class="qr" id="qr"></div>
       <form class="cin" id="cin" autocomplete="off">
-        <input id="ci" placeholder="اكتب سؤالك هنا…" aria-label="اكتب سؤالك">
-        <button class="send" type="submit" aria-label="إرسال"><svg viewBox="0 0 24 24"><path d="M20 12 4 5l3.2 7L4 19l16-7z"/></svg></button>
+        <input id="ci" placeholder="Type your question…" aria-label="Type your question">
+        <button class="send" type="submit" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M20 12 4 5l3.2 7L4 19l16-7z"/></svg></button>
       </form>
     </div>
-    <p class="chatnote">المحادثة دي ردود آلية جاهزة للعرض — مش بوت متصل بخادم، ومفيش أي بيانات بتتسجل عندنا.</p>
+    <p class="chatnote">These are scripted replies written into the page — not a connected bot, and nothing you type is stored.</p>
   </div>
 </section>
 </main>
 
 <footer><div class="wrap">
   <div class="cols">
-    <div><div class="logo" style="margin-bottom:8px"><i><small>11</small>Na</i><span>نواة</span></div><p style="opacity:.8">معمل علوم وفيزياء أونلاين. صفحة نموذجية للعرض.</p></div>
-    <div><h5>روابط</h5><a href="#courses">الكورسات</a><a href="#path">رحلة الدرس</a><a href="#quiz">التحدي</a><a href="#contact">تواصل</a></div>
-    <div><h5>تواصل</h5><a id="waFoot" href="#" target="_blank" rel="noopener">WhatsApp: 01067763081</a><a href="#">الحجز: من 4 العصر لـ 10 بالليل</a></div>
+    <div><div class="logo" style="margin-bottom:8px"><i><small>11</small>Na</i><span>Nawaa</span></div><p style="opacity:.8">An online science lab. Demo page for presentation only.</p></div>
+    <div><h5>Pages</h5><a href="#courses">Courses</a><a href="#path">Lesson path</a><a href="#quiz">Quiz</a><a href="#contact">Contact</a></div>
+    <div><h5>Contact</h5><a id="waFoot" href="#" target="_blank" rel="noopener">WhatsApp: 01067763081</a><a href="#">Bookings: 4 pm to 10 pm</a></div>
   </div>
-  <div class="cp">© <span id="yr"></span> نواة · نموذج تجريبي · صفحة واحدة سريعة على الموبايل</div>
+  <div class="cp">© <span id="yr"></span> Nawaa · demo build · one fast page, built for phones</div>
 </div></footer>
 
-<nav class="tabbar" id="tabbar" aria-label="تنقل">
-  <a href="#home" class="on"><svg viewBox="0 0 24 24"><path d="M3.5 10.6 12 3.6l8.5 7"/><path d="M5.6 9.4V20h12.8V9.4"/></svg>الرئيسية</a><a href="#courses"><svg viewBox="0 0 24 24"><rect x="3.6" y="3.6" width="7" height="7" rx="1.6"/><rect x="13.4" y="3.6" width="7" height="7" rx="1.6"/><rect x="3.6" y="13.4" width="7" height="7" rx="1.6"/><rect x="13.4" y="13.4" width="7" height="7" rx="1.6"/></svg>الكورسات</a><a href="#path"><svg viewBox="0 0 24 24"><path d="M6 20V7a3 3 0 0 1 6 0v10a3 3 0 0 0 6 0V5"/></svg>الرحلة</a><a href="#quiz"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.4"/></svg>تحدي</a><a href="#contact"><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.6L4 21l1.4-4.3A8.5 8.5 0 1 1 20.5 12z"/></svg>تواصل</a>
+<nav class="tabbar" id="tabbar" aria-label="Sections">
+  <a href="#home" class="on"><svg viewBox="0 0 24 24"><path d="M3.5 10.6 12 3.6l8.5 7"/><path d="M5.6 9.4V20h12.8V9.4"/></svg>Home</a><a href="#courses"><svg viewBox="0 0 24 24"><rect x="3.6" y="3.6" width="7" height="7" rx="1.6"/><rect x="13.4" y="3.6" width="7" height="7" rx="1.6"/><rect x="3.6" y="13.4" width="7" height="7" rx="1.6"/><rect x="13.4" y="13.4" width="7" height="7" rx="1.6"/></svg>Courses</a><a href="#path"><svg viewBox="0 0 24 24"><path d="M6 20V7a3 3 0 0 1 6 0v10a3 3 0 0 0 6 0V5"/></svg>Path</a><a href="#quiz"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.4"/></svg>Quiz</a><a href="#contact"><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.6L4 21l1.4-4.3A8.5 8.5 0 1 1 20.5 12z"/></svg>Contact</a>
 </nav>
 
 <div class="fab" id="fab">
-  <div class="opts"><a class="btn wa" id="waFab" href="#" target="_blank" rel="noopener">واتساب</a><a class="btn li" href="tel:+201067763081">اتصال</a></div>
-  <button class="main" id="fabBtn" aria-label="تواصل"><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.6L4 21l1.4-4.3A8.5 8.5 0 1 1 20.5 12z"/></svg><b>1</b></button>
+  <div class="opts"><a class="btn wa" id="waFab" href="#" target="_blank" rel="noopener">WhatsApp</a><a class="btn li" href="tel:+201067763081">Call</a></div>
+  <button class="main" id="fabBtn" aria-label="Contact"><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.6L4 21l1.4-4.3A8.5 8.5 0 1 1 20.5 12z"/></svg><b>1</b></button>
 </div>
 <div id="toast"></div>
 
@@ -413,13 +414,13 @@ html.js .rv.in{opacity:1;transform:none}
 const WA="201067763081";
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const wa=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
-["#waHero","#waFab","#waFoot"].forEach(s=>$(s).href=wa("السلام عليكم، عايز أسأل عن المنصة والكورسات."));
+["#waHero","#waFab","#waFoot"].forEach(s=>$(s).href=wa("Hello, I'd like to ask about the platform and the courses."));
 $("#yr").textContent=new Date().getFullYear();
 let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2200)}
 
 /* dark */
 const db=$("#dark");const pd=()=>db.textContent=document.documentElement.classList.contains("dark")?"☀":"☾";pd();
-db.onclick=()=>{document.documentElement.classList.toggle("dark");localStorage.setItem("nawaa2_dark",document.documentElement.classList.contains("dark")?"1":"0");pd()};
+db.onclick=()=>{document.documentElement.classList.toggle("dark");localStorage.setItem("nawaa3_dark",document.documentElement.classList.contains("dark")?"1":"0");pd()};
 
 /* fab */
 $("#fabBtn").onclick=()=>$("#fab").classList.toggle("on");
@@ -440,60 +441,59 @@ function sc(){
 addEventListener("scroll",()=>{if(!tk){tk=true;requestAnimationFrame(sc)}},{passive:true});sc();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
 $$(".rv").forEach((e,i)=>{e.style.transitionDelay=(i%3)*80+"ms";io.observe(e)});
-const gl=$("#glow");if(matchMedia("(hover:hover)").matches)addEventListener("mousemove",e=>{gl.style.left=e.clientX+"px";gl.style.top=e.clientY+"px"},{passive:true});
 $$(".note").forEach(n=>n.onclick=()=>n.classList.toggle("fx"));
 
 /* lab */
 const ELS=[["H",1],["O",8],["C",6],["N",7],["Na",11],["Cl",17]];
-const RECIPES={"H,H,O":["ماء","H₂O"],"Cl,Na":["ملح الطعام","NaCl"],"C,O,O":["ثاني أكسيد الكربون","CO₂"],"H,H":["غاز الهيدروجين","H₂"],"O,O":["غاز الأكسجين","O₂"],"H,H,H,N":["نشادر (أمونيا)","NH₃"],"C,H,H,H,H":["غاز الميثان","CH₄"],"Cl,H":["كلوريد الهيدروجين","HCl"]};
+const RECIPES={"H,H,O":["Water","H₂O"],"Cl,Na":["Table salt","NaCl"],"C,O,O":["Carbon dioxide","CO₂"],"H,H":["Hydrogen gas","H₂"],"O,O":["Oxygen gas","O₂"],"H,H,H,N":["Ammonia","NH₃"],"C,H,H,H,H":["Methane","CH₄"],"Cl,H":["Hydrogen chloride","HCl"]};
 let beaker=[];
 $("#els").innerHTML=ELS.map(e=>`<button class="el mono" data-s="${e[0]}"><small>${e[1]}</small>${e[0]}</button>`).join("");
 function drawLab(){
   const bk=$("#beaker");
-  bk.innerHTML=beaker.length?beaker.map(s=>`<span class="chip mono">${s}</span>`).join(""):'<div class="ph">الكأس فاضية.. ضيف عناصر</div>';
+  bk.innerHTML=beaker.length?beaker.map(s=>`<span class="chip mono">${s}</span>`).join(""):'<div class="ph">Empty beaker — add elements</div>';
   const key=[...beaker].sort().join(","),r=RECIPES[key],res=$("#res");
   if(r){res.className="res ok";res.innerHTML=`<span>${r[0]}</span><b class="mono">${r[1]}</b>`;for(let i=0;i<7;i++){const b=document.createElement("i");b.className="bub";b.style.left=Math.random()*90+"%";b.style.animationDelay=i*.12+"s";bk.appendChild(b)}}
-  else{res.className="res";res.innerHTML=beaker.length>1?"<span>لسه مش مركّب معروف.. جرّب تعدّل</span>":"<span>النتيجة هتظهر هنا</span>"}
+  else{res.className="res";res.innerHTML=beaker.length>1?"<span>Not a compound we know yet — try changing it</span>":"<span>The result shows here</span>"}
 }
-$$(".el").forEach(b=>b.onclick=()=>{if(beaker.length>=7){toast("الكأس مليانة، امسح الأول");return}beaker.push(b.dataset.s);drawLab()});
+$$(".el").forEach(b=>b.onclick=()=>{if(beaker.length>=7){toast("The beaker is full, clear it first");return}beaker.push(b.dataset.s);drawLab()});
 $("#clr").onclick=()=>{beaker=[];drawLab()};
 $$("#recipes [data-r]").forEach(b=>b.onclick=()=>{beaker=b.dataset.r.split(",");drawLab()});
 
 /* courses */
 const T={sci:["t-sci","Science"],comb:["t-comb","Combined"],phy:["t-phy","Physics"]};
 const C=[
- {t:"sci",s:"Sc",n:"العلوم",g:"خامسة ابتدائي",d:"شرح بتجارب بسيطة وأسئلة بعد كل درس.",f:["16 حصة","اختبار بعد كل درس","ملخصات PDF"],p:40},
- {t:"sci",s:"Sc",n:"العلوم",g:"سادسة ابتدائي",d:"منهج الترم بشرح مبسط وأنشطة.",f:["16 حصة","أنشطة تفاعلية","واجب مصحّح"],p:40},
- {t:"sci",s:"Pr",n:"العلوم",g:"تالتة إعدادي",d:"منهج كامل وبنك أسئلة.",f:["20 حصة","معمل افتراضي","بنك أسئلة"],p:60},
- {t:"comb",s:"Cs",n:"العلوم المتكاملة",g:"أولى ثانوي",d:"أحياء وكيمياء وفيزياء في كورس واحد مترابط.",f:["24 حصة","مراجعة أسبوعية","امتحانات شهرية"],p:80},
- {t:"comb",s:"Rv",n:"مراجعة نهاية الترم",g:"أولى ثانوي",d:"مراجعة مركزة مع أسئلة امتحانات.",f:["10 دروس","أسئلة اختيار","متابعة على واتساب"],p:0},
- {t:"phy",s:"Ph",n:"الفيزياء",g:"تانية ثانوي",d:"قوانين ومسائل محلولة بخطوات واضحة.",f:["18 حصة","مسائل محلولة","ورقة قوانين"],p:90},
- {t:"phy",s:"Ph",n:"الفيزياء",g:"تالتة ثانوي",d:"مراجعة نهائية وامتحانات تجريبية.",f:["22 حصة","امتحانات تجريبية","حل سنوات سابقة"],p:120},
- {t:"phy",s:"Lb",n:"معمل الفيزياء",g:"ثانوي",d:"تجارب افتراضية: حركة، عدسات، كهرباء.",f:["8 معامل","تقرير لكل تجربة","دعم مباشر"],p:70}
+ {t:"sci",s:"Sc",n:"Science",g:"Grade 5",d:"Simple experiments and a short quiz after every lesson.",f:["16 lessons","Quiz after each lesson","PDF summaries"],p:40},
+ {t:"sci",s:"Sc",n:"Science",g:"Grade 6",d:"The full term, explained simply, with activities.",f:["16 lessons","Interactive activities","Marked homework"],p:40},
+ {t:"sci",s:"Sc",n:"Science",g:"Grade 9",d:"The full curriculum plus a question bank.",f:["20 lessons","Virtual lab","Question bank"],p:60},
+ {t:"comb",s:"Cs",n:"Combined Science",g:"Grade 10",d:"Biology, chemistry and physics in one connected course.",f:["24 lessons","Weekly revision","Monthly exams"],p:80},
+ {t:"comb",s:"Rv",n:"End of term revision",g:"Grade 10",d:"Focused revision with real exam questions.",f:["10 sessions","Multiple choice","Follow-up on WhatsApp"],p:0},
+ {t:"phy",s:"Ph",n:"Physics",g:"Grade 11",d:"Laws and problems solved in clear steps.",f:["18 lessons","Worked problems","Formula sheet"],p:90},
+ {t:"phy",s:"Ph",n:"Physics",g:"Grade 12",d:"Final revision and mock exams.",f:["22 lessons","Mock exams","Past papers"],p:120},
+ {t:"phy",s:"Lb",n:"Physics lab",g:"Secondary",d:"Virtual experiments: motion, lenses, circuits.",f:["8 labs","Report per experiment","Direct support"],p:70}
 ];
 let cur=0,tf="all";
 function tiles(){
-  $("#tiles").innerHTML=C.map((c,i)=>`<button class="tile ${T[c.t][0]} ${i===cur?"sel":""} ${tf!=="all"&&tf!==c.t?"dim":""}" data-i="${i}"><span class="n mono">${String(i+1).padStart(2,"0")}</span><span class="sy mono">${c.s}</span><span class="nm">${c.n}<br><small style="font-weight:700">${c.g}</small></span></button>`).join("");
+  $("#tiles").innerHTML=C.map((c,i)=>`<button class="tile ${T[c.t][0]} ${i===cur?"sel":""} ${tf!=="all"&&tf!==c.t?"dim":""}" data-i="${i}"><span class="n mono">${String(i+1).padStart(2,"0")}</span><span class="sy mono">${c.s}</span><span class="nm">${c.n}<br><small>${c.g}</small></span></button>`).join("");
   $$(".tile").forEach(b=>b.onclick=()=>{cur=+b.dataset.i;tiles();panel();if(innerWidth<980)$("#panel").scrollIntoView({behavior:"smooth",block:"center"})});
 }
 function panel(){
   const c=C[cur];
-  $("#panel").innerHTML=`<div class="big ${T[c.t][0]}"><span class="mono" style="font-size:12px;font-weight:700">${String(cur+1).padStart(2,"0")}</span><b class="mono">${c.s}</b></div><h3>${c.n}</h3><div class="g">${c.g} · ${T[c.t][1]}</div><p style="color:var(--mut)">${c.d}</p><ul>${c.f.map(x=>"<li>"+x+"</li>").join("")}</ul><div class="pr"><b>${c.p?c.p+" <small>جنيه / الكورس</small>":"مجانًا"}</b></div><a class="btn wa" target="_blank" rel="noopener" href="${wa("السلام عليكم، عايز أشترك في: "+c.n+" - "+c.g)}">اشترك على واتساب</a><p style="font-size:12px;color:var(--mut);margin-top:8px">كورس تجريبي للعرض فقط.</p>`;
+  $("#panel").innerHTML=`<div class="big ${T[c.t][0]}"><span class="mono" style="font-size:12px;font-weight:700">${String(cur+1).padStart(2,"0")}</span><b class="mono">${c.s}</b></div><h3>${c.n}</h3><div class="g">${c.g} · ${T[c.t][1]}</div><p style="color:var(--muted)">${c.d}</p><ul>${c.f.map(x=>"<li>"+x+"</li>").join("")}</ul><div class="pr"><b>${c.p?c.p+" <small>EGP / course</small>":"Free"}</b></div><a class="btn wa" target="_blank" rel="noopener" href="${wa("Hello, I'd like to join: "+c.n+" - "+c.g)}">Join on WhatsApp</a><p style="font-size:12px;color:var(--muted);margin-top:8px">Demo course, for presentation only.</p>`;
 }
 $$("#legend button").forEach(b=>b.onclick=()=>{$$("#legend button").forEach(x=>x.classList.remove("on"));b.classList.add("on");tf=b.dataset.t;if(tf!=="all"&&C[cur].t!==tf)cur=C.findIndex(c=>c.t===tf);tiles();panel()});
 tiles();panel();
 
 /* quiz */
 const Q=[
- {q:"إيه الوحدة الأساسية في بناء الكائن الحي؟",a:["الخلية","النسيج","العضو","الجهاز"],r:0},
- {q:"إيه رمز عنصر الصوديوم؟",a:["S","Na","N","So"],r:1},
- {q:"وحدة قياس القوة في النظام الدولي؟",a:["الجول","الواط","النيوتن","الباسكال"],r:2}
+ {q:"What is the basic unit of a living thing?",a:["The cell","The tissue","The organ","The system"],r:0},
+ {q:"What is the symbol for sodium?",a:["S","Na","N","So"],r:1},
+ {q:"Which gas do plants take in for photosynthesis?",a:["Oxygen","Carbon dioxide","Nitrogen","Hydrogen"],r:1}
 ];
 let qi=0,sc2=0,res=[];
 function quiz(){
   const b=$("#qb");
   const dots=`<div class="dots">${Q.map((_,i)=>`<i class="${res[i]===1?"d":res[i]===0?"w":""}"></i>`).join("")}</div>`;
-  if(qi>=Q.length){b.innerHTML=dots+`<div class="score"><b class="mono">${sc2}/${Q.length}</b><p style="font-weight:800">${sc2===3?"ممتاز! خدت النجمة ⭐":sc2===2?"كويس جدًا، قرّبت":"جرّب تاني وهتعدّيها"}</p><button class="btn or" style="margin-top:12px" id="qr2">ابدأ من جديد</button></div>`;$("#qr2").onclick=()=>{qi=0;sc2=0;res=[];quiz()};return}
+  if(qi>=Q.length){b.innerHTML=dots+`<div class="score"><b class="mono">${sc2}/${Q.length}</b><p>${sc2===3?"Perfect, all three.":sc2===2?"Close — one to fix.":"Try again, you'll get it."}</p><button class="btn or" style="margin-top:12px" id="qr2">Start over</button></div>`;$("#qr2").onclick=()=>{qi=0;sc2=0;res=[];quiz()};return}
   const q=Q[qi];
   b.innerHTML=dots+`<h4>${qi+1}. ${q.q}</h4>`+q.a.map((o,i)=>`<button class="opt" data-i="${i}">${o}</button>`).join("");
   $$(".opt").forEach(o=>o.onclick=()=>{
@@ -503,16 +503,15 @@ function quiz(){
 }
 quiz();
 
-/* chat */
 /* chat — free-form assistant (client-side, demo) */
 const msgs=$("#msgs"),qrBox=$("#qr"),ci=$("#ci"),cinEl=$("#cin"),chatWa=$("#chatWa");
 const hist=[];let studentName="";
-const clock=()=>new Date().toLocaleTimeString("ar-EG",{hour:"2-digit",minute:"2-digit"});
-const norm=s=>String(s).toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/[^\u0621-\u064Aa-z0-9\s]/g," ").replace(/\s+/g," ").trim();
+const clock=()=>new Date().toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});
+const norm=s=>String(s).toLowerCase().replace(/[^\w\s']/g," ").replace(/\s+/g," ").trim();
 
 function handoff(){
-  const last=hist.slice(-6).map(m=>(m.who==="u"?"أنا: ":"المنصة: ")+m.text).join("\n");
-  return "السلام عليكم، كنت بسأل في شات نواة:\n"+last;
+  const last=hist.slice(-6).map(m=>(m.who==="u"?"Me: ":"Nawaa: ")+m.text).join("\n");
+  return "Hello, I was asking on the Nawaa site:\n"+last;
 }
 function bubble(who,text){
   const row=document.createElement("div");row.className="m "+(who==="u"?"u":"b");
@@ -533,52 +532,50 @@ function chips(list){
   (list||[]).forEach(t=>{const b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=()=>send(t);qrBox.appendChild(b)});
 }
 
-const DEF=["الأسعار كام؟","الكورسات فيها إيه؟","إزاي أشترك؟","المواعيد إمتى؟"];
-const INT=[{id:"greet",k:["سلام","السلام","اهلا","مرحبا","هاي","hi","hello","صباح","مساء","ازيك","اهلين","ازيكم"],
- r:["أهلًا بيك أنا مساعد نواة. أقدر أجاوبك عن الكورسات والأسعار والمواعيد وطريقة الشرح. اسأل براحتك.","أهلًا! اسألني أي حاجة عن المنصة أو الكورسات وأنا أرد عليك على طول."]},
-{id:"price",k:["سعر","اسعار","بكام","كام","فلوس","مصاريف","رسوم","تكلفه","جنيه","غالي","رخيص","خصم","عرض","offer"],
- r:["الأسعار في النموذج التجريبي (أمثلة للعرض):\n• ابتدائي 40 جنيه\n• إعدادي 60 جنيه\n• أولى ثانوي (العلوم المتكاملة) 80 جنيه\n• تانية ثانوي 90 جنيه\n• تالتة ثانوي 120 جنيه\n• معمل الفيزياء 70 جنيه\nومراجعة نهاية الترم مجانًا.","الكورس بيبدأ من 40 جنيه للابتدائي، 80 لأولى ثانوي، و120 لتالتة ثانوي. الأسعار أمثلة للعرض في النموذج التجريبي وممكن تتغير."],
- c:["الكورسات فيها إيه؟","في تجربة مجانية؟","إزاي أدفع؟"]},
-{id:"courses",k:["كورس","كورسات","مواد","ماده","science","physics","كيميا","احياء","فيزيا","علوم","محتوي","منهج"],
- r:["عندنا 8 كورسات: العلوم (خامسة وسادسة ابتدائي)، العلوم (تالتة إعدادي)، العلوم المتكاملة (أولى ثانوي)، مراجعة نهاية الترم، الفيزياء (تانية وتالتة ثانوي)، ومعمل الفيزياء. كل كورس فيه حصص وملخصات وبنك أسئلة.","الكورسات مقسمة 3 أنواع: Science للابتدائي والإعدادي، Combined Science لأولى ثانوي، وPhysics للثانوية. وفيه معمل فيزياء بتجارب افتراضية."],
- c:["الأسعار كام؟","أنهي مرحلة عندكم؟","طريقة الشرح إزاي؟"]},
-{id:"grade",k:["اولي ثانوي","تانيه ثانوي","تالته ثانوي","اعدادي","ابتدائي","صف","مرحله","سنه","ثانوي","مدرسه","اعداديه"],
- r:["بنشتغل من خامسة ابتدائي لتالتة ثانوي. أولى ثانوي عندهم كورس العلوم المتكاملة (أحياء + كيمياء + فيزياء) ومراجعة نهاية الترم.","كل المراحل من خامسة ابتدائي لتالتة ثانوي متاحة. قوللي إنت في أنهي صف وأنا أقولك الكورس المناسب."],
- c:["الكورسات فيها إيه؟","الأسعار كام؟","في تجربة مجانية؟"]},
-{id:"pay",k:["دفع","فودافون","كاش","فيزا","محفظه","تحويل","انستا","انستاباي","ماستر","ميزه","payment","اشترك","اشتراك"],
- r:["الدفع في النموذج التجريبي: فودافون كاش أو إنستاباي أو تحويل بنكي. مفيش دفع فعلي على الصفحة دي، والأسعار أمثلة للعرض.","طرق الدفع: فودافون كاش، إنستاباي، أو تحويل بنكي. بعد التحويل بنبعتلك تفعيل الحساب على واتساب."],
- c:["الأسعار كام؟","سياسة الاسترجاع؟"]},
-{id:"schedule",k:["ميعاد","مواعيد","امتي","وقت","متاح","حجز","احجز","نحجز","معاد","مكالمه","بكره","النهارده","ساعه","schedule"],
- r:["الحجز والمكالمات من 4 العصر لـ 10 بالليل. الدروس أونلاين وبتتفرج عليها في أي وقت يناسبك.","إحنا متاحين كل يوم من 4 العصر لـ 10 بالليل على واتساب، والدروس نفسها مفتوحة 24 ساعة."],
- c:["رقم الواتساب؟","إزاي أشترك؟"]},
-{id:"teacher",k:["مستر","مدرس","مين","ياسين","خبره","بيدرس","المعلم"],
- r:["الشرح مع مستر ياسين (اسم تجريبي في النموذج ده). بيدرّس Science و Combined Science و Physics بالرسم والتجارب.","مستر ياسين بيدرّس العلوم والفيزياء لكل المراحل من خامسة ابتدائي لتالتة ثانوي."]},
-{id:"how",k:["ازاي","طريقه","بيشتغل","المنصه","شرح","فيها ايه","مميزات","فيديو","حصص","درس","دروس"],
- r:["كل درس 4 خطوات: فيديو قصير بيشرح الفكرة بالرسم، تجربة افتراضية تعملها بإيدك، تدريب بيتصحح فورًا مع شرح الإجابة، وتقرير دوري لولي الأمر.","الشرح بالرسم والتجارب مش بالحفظ. بعد كل درس في تدريب بيتصحح على طول، والدروس متاحة طول مدة الاشتراك."],
- c:["في تجربة مجانية؟","المواعيد إمتى؟","الأسعار كام؟"]},
-{id:"trial",k:["تجربه","مجاني","ببلاش","ديمو","demo","مجانا","جرب","تسجيل","حساب"],
- r:["أيوه: معمل التركيب والتحدي شغالين على الصفحة من غير تسجيل، وتقدر تشوف شكل الكورسات كلها. أول درس في كل كورس مفتوح للاطلاع في النسخة الكاملة.","تقدر تجرب المعمل والتحدي فورًا من غير حساب. لو عايز تفتح كورس كامل، كلّمنا على واتساب وهنفعّل التجربة."],
- c:["الأسعار كام؟","رقم الواتساب؟"]},
-{id:"refund",k:["استرجاع","ارجع","الغي","كانسل","refund","رجع","استرداد"],
- r:["سياسة الاسترجاع في النموذج التجريبي: استرجاع كامل خلال أول أسبوع لو الكورس مش مناسب. ده مثال للعرض وهيتحدد نهائي مع صاحب المنصة."]},
-{id:"exams",k:["امتحان","امتحانات","اختبار","بنك","اسئله","واجب","تصحيح","درجات","نتيجه"],
- r:["كل درس وراه تدريب بيتصحح فورًا مع شرح الإجابة الصح. وكل كورس فيه بنك أسئلة، امتحانات شهرية، وفي الثانوية امتحانات تجريبية وحل سنوات سابقة.","في بنك أسئلة لكل كورس، وتدريبات بتتصحح على طول، وامتحانات شهرية بتوضح مستواك."],
- c:["طريقة الشرح إزاي؟","الأسعار كام؟"]},
-{id:"parents",k:["ولي امر","ولي","بابا","ماما","تقرير","متابعه","اهلي","الاهل","parent"],
- r:["ولي الأمر بياخد تقرير دوري على واتساب فيه المستوى والحضور ونتايج التدريبات، ويتابع من أي موبايل من غير ما يقعد جنب الطالب."]},
-{id:"device",k:["موبايل","لاب","لاب توب","نت","انترنت","تحميل","تطبيق","ابليكيشن","كمبيوتر","بيسي","بطيء","مساحه"],
- r:["المنصة صفحة واحدة خفيفة بتفتح من أي موبايل أو لابتوب على المتصفح، من غير تحميل تطبيق ومن غير مساحة على الجهاز. محتاجة نت بس."]},
-{id:"contact",k:["واتساب","واتس","رقم","تليفون","تواصل","اتواصل","كلم","اتصال","بشر","مسؤول","حد يرد","human","whatsapp"],
- r:["رقم المستر على واتساب: 01067763081 — من 4 العصر لـ 10 بالليل. اضغط زرار «واتساب» فوق الشات وهتفتحلك رسالة جاهزة فيها اللي اتكلمنا فيه.","تقدر تكلمنا على 01067763081 على واتساب في أي وقت من 4 العصر لـ 10 بالليل."],
- c:["الأسعار كام؟","المواعيد إمتى؟"]},
-{id:"help",k:["بتعرف","تعمل ايه","مساعده","help","ايه ده","بتساعد","تقدر"],
- r:["أقدر أساعدك في: الأسعار، الكورسات والمراحل، طريقة الشرح، المواعيد، التجربة المجانية، طرق الدفع، والاسترجاع. اكتب أي حاجة من دول أو سؤالك على طول."]},
-{id:"thanks",k:["شكرا","متشكر","تسلم","شكر","جزاك","thanks"],
- r:["العفو! لو عندك أي سؤال تاني أنا هنا.","تسلم، تحت أمرك في أي وقت."]},
-{id:"bye",k:["باي","مع السلامه","bye","تصبح","ماشي سلام"],
- r:["تحت أمرك في أي وقت. بالتوفيق في الدراسة!"]},
-{id:"confused",k:["مش فاهم","صعب","زهقان","تعبان","مبعرفش","مش فهمت","مش واضح","معقد"],
- r:["متقلقش. كل درس بيبدأ بفيديو قصير بمثال من الحياة، وبعده تجربة تعملها بإيدك، وبعدها أسئلة قصيرة تتأكد إنك فهمت. لو حاجة معينة مش واضحة قوللي هي إيه.","خليني أبسطها: الشرح بالرسم والتجربة، والتدريب بيصحح فورًا ويقولك ليه الإجابة غلط. قوللي إنت في أنهي مرحلة وأنا أوضح أكتر."]}
+const DEF=["How much are the courses?","What courses do you have?","How do I subscribe?","What are your hours?"];
+const INT=[
+{id:"greet",k:["hi","hello","hey","good morning","good evening","salam","anyone"],
+ r:["Hi. I'm the Nawaa assistant. Ask me about courses, prices, hours or how lessons work.","Hello. Ask me anything about the platform and I'll answer."]},
+{id:"price",k:["price","prices","cost","costs","how much","fee","fees","egp","pound","cheap","expensive","discount","offer"],
+ r:["Demo prices (placeholders):\n• Grades 5 and 6: 40 EGP\n• Grade 9: 60 EGP\n• Combined Science (Grade 10): 80 EGP\n• Physics Grade 11: 90 EGP\n• Physics Grade 12: 120 EGP\n• Physics lab: 70 EGP\nEnd of term revision is free.","Courses start at 40 EGP for primary, 80 for Combined Science and 120 for Grade 12 Physics. These are placeholders in a demo build."],
+ c:["What courses do you have?","Is there a free trial?","How do I pay?"]},
+{id:"courses",k:["course","courses","subject","subjects","science","physics","chemistry","biology","syllabus","curriculum"],
+ r:["There are eight courses: Science for Grades 5, 6 and 9, Combined Science for Grade 10, end of term revision, Physics for Grades 11 and 12, and the Physics lab. Each one has lessons, summaries and a question bank.","They come in three kinds: Science for primary and prep, Combined Science for Grade 10, and Physics for secondary. Plus a physics lab with virtual experiments."],
+ c:["How much are they?","Which grades do you cover?","How do lessons work?"]},
+{id:"grade",k:["grade","year","class","primary","prep","secondary","school","level"],
+ r:["We cover Grade 5 through Grade 12. Grade 10 has Combined Science plus end of term revision.","Every grade from 5 to 12 is covered. Tell me your grade and I'll point you to the right course."],
+ c:["What courses do you have?","How much are they?","Is there a free trial?"]},
+{id:"pay",k:["pay","payment","card","visa","wallet","transfer","instapay","subscribe","subscription","checkout"],
+ r:["In this demo build payment is by Vodafone Cash, InstaPay or bank transfer. Nothing is charged on this page, and all prices are placeholders.","Payment methods: Vodafone Cash, InstaPay or bank transfer. After the transfer we activate the account on WhatsApp."],
+ c:["How much are they?","What's the refund policy?"]},
+{id:"schedule",k:["hours","time","times","when","open","booking","book","appointment","call","available","schedule"],
+ r:["Bookings and calls run from 4 pm to 10 pm. Lessons are online and you can watch them whenever suits you.","We're on WhatsApp every day from 4 pm to 10 pm. Lessons themselves stay open around the clock."],
+ c:["What's the WhatsApp number?","How do I subscribe?"]},
+{id:"teacher",k:["teacher","mr","yassin","who teaches","tutor","instructor"],
+ r:["Lessons are with Mr Yassin (placeholder name in this demo). He teaches Science, Combined Science and Physics with drawings and experiments.","Mr Yassin teaches science and physics for every grade from 5 to 12."]},
+{id:"trial",k:["trial","free","demo","try","sample","sign up","account","register"],
+ r:["Yes: the molecule lab and the quiz work right on this page with no sign up, and you can open any course to see what's inside. The first lesson of each course is open in the full version.","You can try the lab and the quiz straight away without an account. To open a full course, message us on WhatsApp and we'll switch the trial on."],
+ c:["How much are they?","What's the WhatsApp number?"]},
+{id:"refund",k:["refund","cancel","money back","return","guarantee"],
+ r:["Demo policy: full refund within the first week if the course isn't right for you. That's a placeholder and the final terms are set by the school."]},
+{id:"exams",k:["exam","exams","test","tests","quiz","question bank","homework","marks","grades","score"],
+ r:["Every lesson ends with practice that's marked instantly, with the reasoning for the right answer. Each course has a question bank, monthly exams, and mock exams plus past papers in secondary.","There's a question bank per course, practice marked as you go, and monthly exams that show where you stand."],
+ c:["How do lessons work?","How much are they?"]},
+{id:"parents",k:["parent","parents","mum","dad","report","progress","follow"],
+ r:["A parent gets a short report on WhatsApp covering level, attendance and practice results, and can follow from any phone."]},
+{id:"device",k:["phone","mobile","laptop","computer","app","download","internet","data","offline"],
+ r:["The platform is one light page that opens in any phone or laptop browser. No app to install, no storage used. It needs an internet connection."]},
+{id:"contact",k:["whatsapp","number","phone number","call you","contact","human","someone","support","talk to"],
+ r:["The teacher's WhatsApp is 01067763081, from 4 pm to 10 pm. Tap the WhatsApp button at the top of this chat and it opens a message with this conversation in it.","You can reach us on 01067763081 on WhatsApp any time between 4 pm and 10 pm."],
+ c:["How much are they?","What are your hours?"]},
+{id:"help",k:["what can you do","help","who are you","what is this"],
+ r:["I can help with prices, courses and grades, how lessons work, hours, the free trial, payment and refunds. Type any of those, or just ask."]},
+{id:"thanks",k:["thanks","thank you","cheers","appreciate"],
+ r:["You're welcome. Ask me anything else any time.","Glad to help."]},
+{id:"bye",k:["bye","goodbye","see you","later"],
+ r:["Any time. Good luck with the studying."]},
+{id:"confused",k:["confused","don't understand","hard","difficult","boring","struggling","too much"],
+ r:["No problem. Every lesson starts with a short video using an example from real life, then you run the experiment yourself, then a few questions check it landed. Tell me which part is unclear.","Simplified: it's explained with drawings and experiments, and practice is marked instantly with the reason. Tell me your grade and I'll be more specific."]}
 ];
 
 function match(text){
@@ -588,29 +585,28 @@ function match(text){
   return best;
 }
 function respond(text){
-  const n=norm(text);
   const ty=typing();
   let reply,cs;
-  const mName=text.match(/(?:اسمي|انا|معاك)\s+([\u0621-\u064Aa-zA-Z]{2,20})/);
-  if(mName&&!/ثانوي|ابتدائي|اعدادي|مش|عايز|عاوز|في/.test(mName[1])){
+  const mName=text.match(/(?:my name is|i am|i'm|this is)\s+([A-Za-z]{2,20})/i);
+  if(mName&&!/confused|looking|asking|interested|from/i.test(mName[1])){
     studentName=mName[1];
-    reply="تشرفنا يا "+studentName+" أسألني عن الكورسات أو الأسعار أو المواعيد وأنا أجاوبك.";
+    reply="Nice to meet you, "+studentName+". Ask me about the courses, prices or hours and I'll answer.";
     cs=DEF;
   } else if(/^\+?\d{8,14}$/.test(text.replace(/\s/g,""))){
-    reply="تمام، خدت رقمك. لو عايز المستر يتواصل معاك، اضغط «واتساب» فوق وهيبعتله الرقم مع الرسالة.";
-    cs=["رقم الواتساب؟","الأسعار كام؟"];
+    reply="Got your number. If you want the teacher to call you, tap WhatsApp at the top and it goes with your message.";
+    cs=["What's the WhatsApp number?","How much are they?"];
   } else {
-    const MONEY=/(بكام|كام|سعر|اسعار|فلوس|مصاريف|رسوم|جنيه|تكلفه|تكلفة|غالي|رخيص)/;
-    const it=MONEY.test(n)?INT.find(x=>x.id==="price"):match(text);
+    const MONEY=/(price|cost|much|fee|egp|pound|cheap|expensive|discount)/;
+    const it=MONEY.test(norm(text))?INT.find(x=>x.id==="price"):match(text);
     if(it){
       reply=it.r[Math.floor(Math.random()*it.r.length)];
       cs=it.c||DEF;
     } else {
-      reply="مش متأكد إني فهمت السؤال ده. أقدر أجاوبك عن الكورسات والأسعار والمواعيد والدفع وطريقة الشرح. لو سؤالك خاص بحاجة تانية، اكتب «واتساب» وأوصلك للمستر.";
-      cs=["الكورسات فيها إيه؟","الأسعار كام؟","رقم الواتساب؟"];
+      reply="I'm not sure I followed that one. I can help with courses, prices, hours, payment and how lessons work. If it's something else, type WhatsApp and I'll pass you to the teacher.";
+      cs=["What courses do you have?","How much are they?","What's the WhatsApp number?"];
     }
   }
-  const delay=Math.min(1400,420+reply.length*7);
+  const delay=Math.min(1400,420+reply.length*6);
   setTimeout(()=>{ty.remove();bubble("b",reply);chips(cs)},delay);
 }
 function send(text){
@@ -619,8 +615,7 @@ function send(text){
 }
 cinEl.onsubmit=e=>{e.preventDefault();send(ci.value)};
 chips(DEF);
-setTimeout(()=>bubble("b","أهلًا أنا مساعد نواة — نسخة تجريبية. اسألني أي حاجة: الأسعار، الكورسات، المواعيد، طريقة الشرح، أو إزاي تشترك."),400);
-
+setTimeout(()=>bubble("b","Hi — I'm the Nawaa assistant, a demo build. Ask me anything: prices, courses, hours, how lessons work, or how to subscribe."),400);
 </script>
 </body>
 </html>
