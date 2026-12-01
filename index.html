@@ -600,7 +600,8 @@ function respond(text){
     reply="تمام، خدت رقمك. لو عايز المستر يتواصل معاك، اضغط «واتساب» فوق وهيبعتله الرقم مع الرسالة.";
     cs=["رقم الواتساب؟","الأسعار كام؟"];
   } else {
-    const it=match(text);
+    const MONEY=/(بكام|كام|سعر|اسعار|فلوس|مصاريف|رسوم|جنيه|تكلفه|تكلفة|غالي|رخيص)/;
+    const it=MONEY.test(n)?INT.find(x=>x.id==="price"):match(text);
     if(it){
       reply=it.r[Math.floor(Math.random()*it.r.length)];
       cs=it.c||DEF;
