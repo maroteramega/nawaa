@@ -7,36 +7,24 @@
 <meta name="description" content="نواة: معمل Science أونلاين. جرّب تركيب المركبات، استكشف الكورسات في جدول دوري، وكلّم المدرس على واتساب. نموذج تجريبي للعرض.">
 <meta property="og:title" content="نواة | معمل Science">
 <meta property="og:description" content="تعلّم Science و Combined Science و Physics بالتجربة. نموذج تجريبي.">
-<meta name="theme-color" content="#f5f6f8">
+<meta name="theme-color" content="#111316">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23ff5a1f'/%3E%3Ctext x='50' y='70' font-size='56' font-weight='900' font-family='Arial' fill='%2314110f' text-anchor='middle'%3ENa%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
-:root{
---bg:#f5f6f8;--surface:#ffffff;--surface-2:#eef1f6;--ink:#0d1526;--ink-2:#2c3a52;--muted:#5d6b82;
---line:#e2e7ee;--line-2:#ccd5e1;--navy:#0b1523;--navy-ink:#e9eef5;--navy-mut:#9db0c6;
---acc:#0f6b62;--acc-h:#0b564e;--acc-ink:#ffffff;--acc-soft:#e6f1ef;
---c1:#0f6b62;--c2:#31497a;--c3:#8a5a2b;
---ok-bg:#e9f5ee;--ok-ink:#14653f;--ok-line:#b9dcc6;
---no-bg:#fbecec;--no-ink:#9d2b2b;--no-line:#f0c7c7;
---wa:#0d7a4d;
---or:var(--acc);--li:var(--c2);--bl:var(--c3);
---sh:0 1px 2px rgba(13,21,38,.05),0 14px 34px -24px rgba(13,21,38,.5);
---sh-sm:0 1px 2px rgba(13,21,38,.05);
---sh-lg:0 2px 6px rgba(13,21,38,.05),0 30px 64px -36px rgba(13,21,38,.55);
-}
-html.dark{--bg:#0a1018;--surface:#111a26;--surface-2:#17212f;--ink:#e9eef5;--ink-2:#c6d1e0;--muted:#93a1b5;
---line:#22303f;--line-2:#2f4054;
---acc:#37b3a5;--acc-h:#49c6b7;--acc-ink:#04120f;--acc-soft:#0e2a29;
---c1:#17796e;--c2:#3d5a8c;--c3:#8d6236;
---ok-bg:#0f2a1e;--ok-ink:#79d7a3;--ok-line:#1e4a35;
---no-bg:#2a1414;--no-ink:#f0a5a5;--no-line:#4a2222;
---wa:#158a56;
---sh:0 1px 2px rgba(0,0,0,.35),0 14px 34px -24px rgba(0,0,0,.9);
---sh-sm:0 1px 2px rgba(0,0,0,.35);
---sh-lg:0 2px 6px rgba(0,0,0,.4),0 30px 64px -36px rgba(0,0,0,.95);
-}
+:root{--bg:#111316;--surface:#1e2023;--surface-2:#2b2d30;--ink:#eaf1f6;--ink-2:#cfd5da;--muted:#8b9096;
+--line:#303234;--line-2:#4a4c4e;--navy:#090a0c;--navy-ink:#eaf1f6;--navy-mut:#8b9096;--acc:#6aafdc;
+--acc-h:#85bde2;--acc-ink:#0d0e10;--acc-soft:#2b3d4b;--c1:#4682a9;--c2:#a3782f;--c3:#6a5f8f;
+--ok-bg:#0f2a1e;--ok-ink:#79d7a3;--ok-line:#1e4a35;--no-bg:#2a1414;--no-ink:#f0a5a5;--no-line:#4a2222;
+--wa:#158a56;--or:var(--acc);--li:var(--c2);--bl:var(--c3);--sh:0 1px 2px rgba(0,0,0,.35),0 14px 34px -24px rgba(0,0,0,.9);--sh-sm:0 1px 2px rgba(0,0,0,.35);
+--sh-lg:0 2px 6px rgba(0,0,0,.4),0 30px 64px -36px rgba(0,0,0,.95);}
+html.light{--bg:#f4f6f8;--surface:#ffffff;--surface-2:#e0e8ee;--ink:#0f1b27;--ink-2:#39434c;--muted:#5f666d;
+--line:#cddbe4;--line-2:#b1c8d7;--navy:#0d1924;--navy-ink:#e4ebf2;--navy-mut:#96a0a8;--acc:#2f6f96;
+--acc-h:#275b7b;--acc-ink:#ffffff;--acc-soft:#e6eef2;--c1:#2f6f96;--c2:#9a7420;--c3:#5f5687;
+--ok-bg:#e9f5ee;--ok-ink:#14653f;--ok-line:#b9dcc6;--no-bg:#fbecec;--no-ink:#9d2b2b;--no-line:#f0c7c7;
+--wa:#0d7a4d;--or:var(--acc);--li:var(--c2);--bl:var(--c3);--sh:0 1px 2px rgba(13,21,38,.05),0 14px 34px -24px rgba(13,21,38,.5);--sh-sm:0 1px 2px rgba(13,21,38,.05);
+--sh-lg:0 2px 6px rgba(13,21,38,.05),0 30px 64px -36px rgba(13,21,38,.55);}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{font-family:'Cairo','Segoe UI',Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
@@ -82,7 +70,6 @@ main,header,footer,.strip{position:relative;z-index:1}
 h1{font-size:clamp(38px,6.4vw,78px);line-height:1.2;font-weight:800;margin:18px 0 20px;letter-spacing:-1.2px}
 h1 .o{color:var(--acc)}
 h1 .h{background:linear-gradient(transparent 74%,var(--acc-soft) 74%);padding:0 2px}
-html.dark h1 .h{background:linear-gradient(transparent 80%,rgba(55,179,165,.28) 80%)}
 .lead{font-size:17px;color:var(--muted);max-width:520px;margin-bottom:24px}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
 .lab{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh-lg);padding:20px}
@@ -111,7 +98,7 @@ html.dark h1 .h{background:linear-gradient(transparent 80%,rgba(55,179,165,.28) 
 .strip{background:var(--navy);color:var(--navy-ink);overflow:hidden;border-block:1px solid var(--navy);margin:34px 0 8px}
 .strip div{display:flex;gap:44px;white-space:nowrap;padding:11px 0;width:max-content;animation:slide 38s linear infinite;font-weight:700;font-size:17px;letter-spacing:.5px}
 .strip span{opacity:.55}
-.strip span:nth-child(3n+1){color:#6fd0c2;opacity:.85}
+.strip span:nth-child(3n+1){color:#8fc6ea;opacity:.85}
 @keyframes slide{to{transform:translateX(50%)}}
 
 section{padding:78px 0 10px}
@@ -231,7 +218,7 @@ details p{color:var(--muted);padding-bottom:15px;font-size:14.5px}
 footer{margin-top:84px;background:var(--navy);color:var(--navy-ink);padding:44px 0 104px;position:relative;z-index:1}
 footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}
 footer h5{font-size:14px;margin-bottom:10px;color:#fff;font-weight:800}
-footer a{display:block;margin:6px 0;opacity:.75;font-size:14px}footer a:hover{opacity:1;color:#6fd0c2}
+footer a{display:block;margin:6px 0;opacity:.75;font-size:14px}footer a:hover{opacity:1;color:#8fc6ea}
 footer .cp{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-top:16px;font-size:12px;text-align:center;opacity:.55}
 footer .logo i{background:#183048;color:#cfe0ef;border-color:#243c56}
 
@@ -270,7 +257,7 @@ html.js .rv.in{opacity:1;transform:none}
 }
 @media(max-width:560px){.tiles{grid-template-columns:repeat(2,1fr)}.els{grid-template-columns:repeat(6,1fr)}.wrap{padding:0 16px}.path{padding-inline-start:48px}.st .dot{inset-inline-start:-42px}.msgs{height:380px;padding:14px}.m{max-width:92%}h1{letter-spacing:-.5px}.qa,.qb{padding:22px}.ch{padding:12px 14px;gap:10px}.ch i{width:38px;height:38px;font-size:15px}.ch small{font-size:10.5px}.chwa{font-size:11.5px;padding:5px 10px}}
 </style>
-<script>document.documentElement.classList.add('js');if(localStorage.getItem('nawaa2_dark')==='1')document.documentElement.classList.add('dark');</script>
+<script>document.documentElement.classList.add('js');if(localStorage.getItem('nawaa2_light')==='1')document.documentElement.classList.add('light');</script>
 </head>
 <body>
 <div id="bar"></div><div class="glow" id="glow"></div>
@@ -286,7 +273,7 @@ html.js .rv.in{opacity:1;transform:none}
 
 <header><div class="wrap top">
   <a href="#home" class="logo"><i><small>11</small>Na</i><span>نواة</span></a>
-  <div class="tools"><button class="sq" id="dark" aria-label="dark">🌙</button><a href="#contact" class="btn or">كلّمنا</a></div>
+  <div class="tools"><button class="sq" id="dark" aria-label="الوضع الفاتح">☀</button><a href="#contact" class="btn or">كلّمنا</a></div>
 </div></header>
 
 <main>
@@ -418,8 +405,8 @@ $("#yr").textContent=new Date().getFullYear();
 let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2200)}
 
 /* dark */
-const db=$("#dark");const pd=()=>db.textContent=document.documentElement.classList.contains("dark")?"☀":"☾";pd();
-db.onclick=()=>{document.documentElement.classList.toggle("dark");localStorage.setItem("nawaa2_dark",document.documentElement.classList.contains("dark")?"1":"0");pd()};
+const db=$("#dark");const pd=()=>db.textContent=document.documentElement.classList.contains("light")?"☾":"☀";pd();
+db.onclick=()=>{document.documentElement.classList.toggle("light");localStorage.setItem("nawaa2_light",document.documentElement.classList.contains("light")?"1":"0");pd()};
 
 /* fab */
 $("#fabBtn").onclick=()=>$("#fab").classList.toggle("on");
