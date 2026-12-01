@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نواة | منصة مستر ياسين لشرح العلوم والفيزياء</title>
+<meta name="description" content="نواة: منصة مستر ياسين لشرح Science و Combined Science و Physics. كورسات، معامل افتراضية، امتحانات ومتابعة لولي الأمر. نموذج تجريبي للعرض.">
+<meta property="og:title" content="نواة | منصة مستر ياسين للعلوم">
+<meta property="og:description" content="شرح مبسط للعلوم والفيزياء مع معامل افتراضية وامتحانات ومتابعة. نموذج تجريبي.">
+<meta name="theme-color" content="#0b1530">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%230b1530'/%3E%3Ccircle cx='50' cy='50' r='11' fill='%232dd4bf'/%3E%3Cellipse cx='50' cy='50' rx='34' ry='13' fill='none' stroke='%23ffb454' stroke-width='5'/%3E%3Cellipse cx='50' cy='50' rx='34' ry='13' fill='none' stroke='%232dd4bf' stroke-width='5' transform='rotate(60 50 50)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f8fb; --bg2:#e7f1f7; --card:#ffffff; --ink:#0c1a33; --mut:#5a6a85; --line:#dbe6ef;
+  --navy:#0b1530; --navy2:#13244a; --mint:#2dd4bf; --mint2:#0ea5a0; --amber:#ffb454; --violet:#7c6cff;
+  --shadow:0 10px 30px rgba(11,21,48,.08); --shadow2:0 24px 60px rgba(11,21,48,.16);
+  --r:22px; --glass:rgba(255,255,255,.78);
+}
+html.dark{
+  --bg:#0a1126; --bg2:#0e1833; --card:#111d3c; --ink:#eaf1ff; --mut:#9fb0cf; --line:#223157;
+  --shadow:0 10px 30px rgba(0,0,0,.35); --shadow2:0 24px 60px rgba(0,0,0,.5); --glass:rgba(14,24,51,.8);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{font-family:'Cairo','Segoe UI',Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .35s,color .35s}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+#prog{position:fixed;top:0;inset-inline:0;height:4px;z-index:100;background:transparent}
+#prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--mint),var(--violet),var(--amber));transform-origin:right}
+html[dir=ltr] #prog i{transform-origin:left}
+.demo{background:var(--navy);color:#cfe0ff;font-size:13px;text-align:center;padding:7px 14px}
+.demo b{color:var(--amber)}
+
+/* header */
+header{position:sticky;top:0;z-index:60;padding:12px 0;transition:.3s}
+header .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;padding:8px 14px;box-shadow:var(--shadow);transition:.3s}
+header.small .bar{padding:5px 12px;box-shadow:var(--shadow2)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;letter-spacing:.3px}
+.logo svg{width:42px;height:42px;flex:none}
+.logo span em{font-style:normal;color:var(--mint2)}
+nav.links{display:flex;gap:4px;background:var(--bg2);padding:5px;border-radius:16px;border:1px solid var(--line)}
+nav.links a{padding:7px 16px;border-radius:12px;font-weight:700;font-size:15px;color:var(--mut);transition:.25s}
+nav.links a:hover{color:var(--ink)}
+nav.links a.on{background:var(--card);color:var(--ink);box-shadow:0 4px 12px rgba(11,21,48,.1)}
+.tools{display:flex;align-items:center;gap:8px}
+.sq{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);display:grid;place-items:center;font-weight:800;font-size:13px;transition:.25s}
+.sq:hover{transform:translateY(-2px);border-color:var(--mint)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:15px;font-weight:800;font-size:16px;transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-3px)}
+.btn-p{background:linear-gradient(135deg,var(--mint2),var(--violet));color:#fff;box-shadow:0 10px 24px rgba(14,165,160,.35)}
+.btn-p:hover{box-shadow:0 16px 32px rgba(124,108,255,.4)}
+.btn-g{border:2px solid var(--line);background:var(--card)}
+.btn-g:hover{border-color:var(--mint)}
+.btn-w{background:#18b66a;color:#fff;box-shadow:0 10px 24px rgba(24,182,106,.35)}
+.btn-sm{padding:9px 18px;font-size:14px;border-radius:13px}
+#burger{display:none}
+#drawer{display:none}
+
+/* hero */
+.hero{position:relative;padding:54px 0 70px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 400px at 85% 10%,rgba(45,212,191,.22),transparent 70%),radial-gradient(520px 380px at 8% 70%,rgba(124,108,255,.18),transparent 70%);pointer-events:none}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:46px 46px;opacity:.35;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%)}
+.sym{position:absolute;font-weight:900;color:var(--ink);opacity:.07;font-size:44px;pointer-events:none;will-change:transform;animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -16px}}
+.hero-in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);padding:6px 16px;border-radius:99px;font-weight:700;font-size:14px;box-shadow:var(--shadow)}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(45,212,191,.6);animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(45,212,191,0)}100%{box-shadow:0 0 0 0 rgba(45,212,191,0)}}
+h1{font-size:clamp(34px,5.6vw,60px);line-height:1.2;font-weight:900;margin:18px 0 14px;letter-spacing:-.5px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--mint2),var(--violet) 60%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:18px;max-width:540px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 22px}
+.mini{display:flex;gap:18px;flex-wrap:wrap;color:var(--mut);font-weight:700;font-size:14px}
+.mini span:before{content:"✓";color:var(--mint2);margin-inline-end:6px;font-weight:900}
+
+.portal{position:relative;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:26px;box-shadow:var(--shadow2)}
+.portal:before{content:"";position:absolute;inset:-2px;border-radius:32px;background:linear-gradient(135deg,var(--mint),var(--violet),var(--amber));z-index:-1;opacity:.5;filter:blur(18px)}
+.portal h3{font-size:22px;font-weight:900;margin-bottom:2px}
+.portal small{color:var(--mut)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
+.seg button{padding:11px;border-radius:14px;border:2px solid var(--line);font-weight:800;transition:.25s}
+.seg button.on{background:linear-gradient(135deg,var(--mint2),var(--violet));color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(14,165,160,.3)}
+label.f{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}
+.fi{width:100%;padding:13px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg);outline:0;transition:.25s}
+.fi:focus{border-color:var(--mint);box-shadow:0 0 0 4px rgba(45,212,191,.18)}
+.portal .btn{width:100%;margin-top:16px}
+.who{display:flex;align-items:center;gap:12px;margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.who svg{width:48px;height:48px;border-radius:50%;flex:none}
+.who b{display:block;line-height:1.3}
+.who small{font-size:13px}
+.bubble{position:absolute;top:-22px;inset-inline-start:-18px;background:var(--navy);color:#fff;padding:8px 16px;border-radius:14px;font-weight:700;font-size:14px;box-shadow:var(--shadow2);animation:floaty 5s ease-in-out infinite}
+.bubble:after{content:"";position:absolute;bottom:-6px;inset-inline-start:24px;width:14px;height:14px;background:var(--navy);transform:rotate(45deg)}
+
+/* stats */
+.stats{margin-top:-34px;position:relative;z-index:2}
+.stats .box{display:grid;grid-template-columns:repeat(4,1fr);background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:26px;padding:26px 10px;box-shadow:var(--shadow2)}
+.stats .it{text-align:center;padding:4px 10px;border-inline-end:1px solid rgba(255,255,255,.1)}
+.stats .it:last-child{border:0}
+.stats b{display:block;font-size:38px;font-weight:900;color:var(--mint);line-height:1.2}
+.stats span{color:#b7c6e6;font-size:14px;font-weight:600}
+
+/* sections */
+section{padding:84px 0 20px}
+.head{text-align:center;max-width:680px;margin:0 auto 38px}
+.head h2{font-size:clamp(28px,4vw,42px);font-weight:900;line-height:1.3;margin:14px 0 8px;background:linear-gradient(90deg,var(--ink),var(--mint2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.head p{color:var(--mut)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.filters button{display:flex;align-items:center;gap:8px;padding:10px 18px;border-radius:16px;border:1px solid var(--line);background:var(--card);font-weight:800;transition:.25s}
+.filters button small{font-size:12px;background:var(--bg2);padding:1px 9px;border-radius:99px;color:var(--mut)}
+.filters button:hover{transform:translateY(-2px)}
+.filters button.on{background:linear-gradient(135deg,var(--mint2),var(--violet));color:#fff;border-color:transparent;box-shadow:0 10px 22px rgba(14,165,160,.3)}
+.filters button.on small{background:rgba(255,255,255,.22);color:#fff}
+.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.course{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:14px 14px 20px;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;transform-style:preserve-3d;will-change:transform}
+.course:hover{box-shadow:var(--shadow2)}
+.course.hide{display:none}
+.vis{position:relative;height:200px;border-radius:20px;overflow:hidden;background:radial-gradient(circle at 50% 60%,#13335f,#060b1c 75%)}
+.vis svg{position:absolute;inset:0;width:100%;height:100%}
+.tag{position:absolute;top:12px;padding:4px 12px;border-radius:99px;font-size:12px;font-weight:800;color:#fff;z-index:2}
+.tag.a{inset-inline-start:12px;background:linear-gradient(90deg,var(--mint2),var(--violet))}
+.tag.b{inset-inline-end:12px;background:rgba(255,255,255,.92);color:#0b1530}
+.course h3{font-size:20px;font-weight:900;margin:16px 6px 2px}
+.course .by{display:inline-block;margin:0 6px 8px;background:var(--bg2);padding:1px 12px;border-radius:10px;font-size:13px;font-weight:700;color:var(--mut)}
+.course p{margin:0 6px;color:var(--mut);font-size:14.5px;min-height:50px}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 6px 0}
+.price{font-weight:900;font-size:24px}
+.price small{font-size:13px;color:var(--mut);font-weight:700}
+.foot .acts{display:flex;gap:8px}
+
+/* method */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px 22px;box-shadow:var(--shadow);transition:.3s}
+.step:hover{transform:translateY(-6px);border-color:var(--mint)}
+.step .ic{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:28px;background:linear-gradient(135deg,rgba(45,212,191,.2),rgba(124,108,255,.2));margin-bottom:12px}
+.step h4{font-size:18px;font-weight:900}
+.step p{color:var(--mut);font-size:14.5px}
+.step:after{counter-increment:s;content:"0" counter(s);position:absolute;top:14px;inset-inline-end:18px;font-weight:900;font-size:34px;color:var(--line)}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.about h3{font-size:26px;font-weight:900;line-height:1.4;margin-bottom:12px}
+.about p{color:var(--mut);margin-bottom:18px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 20px;box-shadow:var(--shadow)}
+.pill b{display:block;margin-bottom:8px}
+.pill li{list-style:none;display:flex;gap:10px;align-items:center;margin:8px 0;font-weight:600}
+.pill li:before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--mint);color:#04332f;display:grid;place-items:center;font-size:13px;font-weight:900}
+.stack{position:relative;height:360px}
+.sc{position:absolute;width:78%;padding:24px;border-radius:26px;box-shadow:var(--shadow2);transition:.4s}
+.sc.one{top:0;inset-inline-start:0;background:linear-gradient(135deg,var(--mint2),var(--violet));color:#fff;transform:rotate(-6deg)}
+.sc.two{bottom:0;inset-inline-end:0;background:var(--card);border:1px solid var(--line);transform:rotate(5deg)}
+.stack:hover .one{transform:rotate(-2deg) translateY(-6px)}.stack:hover .two{transform:rotate(2deg) translateY(6px)}
+.sc .e{font-size:38px}.sc h4{font-size:20px;font-weight:900;margin:6px 0 4px}.sc p{font-size:14.5px;margin:0;opacity:.85}
+
+/* reviews */
+.rv-row{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 24px;scrollbar-width:none}
+.rv-row::-webkit-scrollbar{display:none}
+.rev{flex:0 0 min(340px,82%);scroll-snap-align:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow)}
+.rev .st{color:var(--amber);letter-spacing:2px}
+.rev p{margin:8px 0 14px;color:var(--mut);font-size:15px}
+.rev .u{display:flex;align-items:center;gap:10px;font-weight:800}
+.rev .u i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--mint2),var(--violet));color:#fff;font-style:normal}
+.rev .u small{display:block;color:var(--mut);font-weight:600}
+
+/* faq */
+.faq{max-width:780px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:12px;padding:4px 20px;transition:.25s}
+details[open]{border-color:var(--mint);box-shadow:var(--shadow)}
+summary{cursor:pointer;list-style:none;font-weight:800;padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:24px;color:var(--mint2);transition:.25s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mut);padding-bottom:14px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:32px;overflow:hidden;box-shadow:var(--shadow2);border:1px solid var(--line)}
+.contact .l{background:linear-gradient(145deg,var(--navy),var(--navy2));color:#fff;padding:38px;position:relative;overflow:hidden}
+.contact .l:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.35),transparent 70%);bottom:-100px;inset-inline-start:-80px}
+.contact .l h3{font-size:30px;font-weight:900;line-height:1.35}
+.contact .l p{color:#b7c6e6;margin:10px 0 22px}
+.ci{display:flex;align-items:center;gap:12px;margin:12px 0;font-weight:700}
+.ci i{width:42px;height:42px;border-radius:14px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-style:normal;font-size:20px}
+.contact .r{background:var(--card);padding:38px}
+
+footer{margin-top:90px;background:var(--navy);color:#b7c6e6;padding:46px 0 24px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+footer h5{color:#fff;font-size:17px;margin-bottom:10px}
+footer a{display:block;margin:6px 0;transition:.2s}footer a:hover{color:var(--mint)}
+footer .logo{color:#fff;margin-bottom:10px}
+footer .cp{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-top:16px;font-size:13px;text-align:center}
+
+/* floats */
+#wa{position:fixed;bottom:22px;inset-inline-start:22px;z-index:70;display:flex;align-items:center;gap:10px}
+#wa .ball{position:relative;width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#25d366,#128c7e);display:grid;place-items:center;box-shadow:0 12px 28px rgba(18,140,126,.5);transition:.25s}
+#wa .ball:hover{transform:scale(1.1) rotate(-6deg)}
+#wa .ball:before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ring 2s infinite}
+@keyframes ring{to{transform:scale(1.55);opacity:0}}
+#wa .ball b{position:absolute;top:-4px;inset-inline-end:-2px;background:#ff4d6d;color:#fff;font-size:11px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center}
+#wa .lbl{background:var(--card);border:1px solid var(--line);padding:6px 14px;border-radius:99px;font-weight:800;font-size:14px;box-shadow:var(--shadow);transition:.3s;white-space:nowrap}
+#wa .lbl:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#18b66a;margin-inline-end:8px}
+#top{position:fixed;bottom:26px;inset-inline-end:22px;z-index:70;width:46px;height:46px;border-radius:14px;background:var(--navy);color:#fff;font-size:20px;box-shadow:var(--shadow2);opacity:0;pointer-events:none;transform:translateY(14px);transition:.3s}
+#top.on{opacity:1;pointer-events:auto;transform:none}
+#toast{position:fixed;bottom:96px;left:50%;transform:translate(-50%,30px);background:var(--navy);color:#fff;padding:11px 22px;border-radius:14px;font-weight:700;z-index:90;opacity:0;pointer-events:none;transition:.35s;box-shadow:var(--shadow2);max-width:90vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;z-index:95;background:rgba(6,11,28,.65);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:18px}
+.modal.on{display:flex;animation:fade .25s}
+@keyframes fade{from{opacity:0}}
+.mb{background:var(--card);border-radius:28px;width:min(560px,100%);max-height:90vh;overflow:auto;box-shadow:var(--shadow2);animation:pop .35s cubic-bezier(.2,1.2,.4,1)}
+@keyframes pop{from{transform:scale(.9) translateY(20px);opacity:0}}
+.mb .vis{border-radius:0;height:190px}
+.mb .pad{padding:22px 26px 26px}
+.mb h3{font-size:24px;font-weight:900}
+.mb ul{margin:12px 0 18px;list-style:none}
+.mb li{margin:7px 0;font-weight:600}.mb li:before{content:"✓ ";color:var(--mint2);font-weight:900}
+.mx{position:absolute;top:12px;inset-inline-end:12px;z-index:5;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.9);color:#0b1530;font-weight:900}
+.mw{position:relative}
+
+.rv{opacity:1}
+html.js .rv{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+html.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+@media(max-width:980px){
+  nav.links{display:none}
+  #burger{display:grid}
+  #drawer{display:none;margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px;box-shadow:var(--shadow2)}
+  #drawer.on{display:block}
+  #drawer a{display:block;padding:12px 14px;border-radius:12px;font-weight:800}
+  #drawer a:hover{background:var(--bg2)}
+  .hero-in,.about,.contact{grid-template-columns:1fr}
+  .courses{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .stats .box{grid-template-columns:1fr 1fr;gap:14px 0}
+  .stats .it:nth-child(2){border:0}
+  footer .cols{grid-template-columns:1fr}
+  .tools .btn-sm{display:none}
+  .stack{height:auto;display:grid;gap:16px}
+  .sc{position:relative;width:100%;transform:none!important}
+}
+@media(max-width:640px){
+  .courses,.steps{grid-template-columns:1fr}
+  .wrap{padding:0 16px}
+  .contact .l,.contact .r{padding:26px}
+  #wa .lbl{display:none}
+  .hero{padding-top:34px}
+  .stats b{font-size:30px}
+}
+</style>
+<script>document.documentElement.classList.add('js');if(localStorage.getItem('nawaa_theme')==='dark')document.documentElement.classList.add('dark');</script>
+</head>
+<body>
+<div id="prog"><i></i></div>
+<div class="demo" data-ar="نموذج تجريبي (Demo) — الأسماء والأسعار والمحتوى أمثلة للعرض. واتساب 01067763081" data-en="Demo page — names, prices and content are samples. WhatsApp 01067763081">نموذج تجريبي (Demo) — الأسماء والأسعار والمحتوى أمثلة للعرض. واتساب 01067763081</div>
+
+<header id="hd">
+  <div class="wrap">
+    <div class="bar">
+      <a href="#home" class="logo" aria-label="نواة">
+        <svg viewBox="0 0 100 100"><rect width="100" height="100" rx="28" fill="#0b1530"/><circle cx="50" cy="50" r="10" fill="#2dd4bf"/><ellipse cx="50" cy="50" rx="35" ry="13" fill="none" stroke="#ffb454" stroke-width="5"/><ellipse cx="50" cy="50" rx="35" ry="13" fill="none" stroke="#2dd4bf" stroke-width="5" transform="rotate(60 50 50)"/><ellipse cx="50" cy="50" rx="35" ry="13" fill="none" stroke="#7c6cff" stroke-width="5" transform="rotate(120 50 50)"/></svg>
+        <span>Naw<em>aa</em></span>
+      </a>
+      <nav class="links" id="nav">
+        <a href="#home" class="on" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="#courses" data-ar="الكورسات" data-en="Courses">الكورسات</a>
+        <a href="#method" data-ar="طريقتنا" data-en="Method">طريقتنا</a>
+        <a href="#about" data-ar="من نحن" data-en="About">من نحن</a>
+        <a href="#contact" data-ar="اتصل بنا" data-en="Contact">اتصل بنا</a>
+      </nav>
+      <div class="tools">
+        <button class="sq" id="lang" aria-label="language">EN</button>
+        <button class="sq" id="theme" aria-label="theme">🌙</button>
+        <a href="#contact" class="btn btn-p btn-sm" data-ar="⚡ احجز مكانك" data-en="⚡ Join now">⚡ احجز مكانك</a>
+        <button class="sq" id="burger" aria-label="menu">☰</button>
+      </div>
+    </div>
+    <div id="drawer">
+      <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="#courses" data-ar="الكورسات" data-en="Courses">الكورسات</a>
+      <a href="#method" data-ar="طريقتنا" data-en="Method">طريقتنا</a>
+      <a href="#about" data-ar="من نحن" data-en="About">من نحن</a>
+      <a href="#contact" data-ar="اتصل بنا" data-en="Contact">اتصل بنا</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home" style="padding-top:54px">
+  <div class="grid-bg"></div>
+  <span class="sym" data-p=".3" style="top:40px;inset-inline-end:6%">H₂O</span>
+  <span class="sym" data-p=".5" style="top:46%;inset-inline-start:3%;animation-delay:-2s">E=mc²</span>
+  <span class="sym" data-p=".2" style="bottom:70px;inset-inline-end:44%;animation-delay:-4s">NaCl</span>
+  <span class="sym" data-p=".4" style="top:90px;inset-inline-start:40%;animation-delay:-1s">ΔH</span>
+  <div class="wrap hero-in">
+    <div>
+      <span class="chip rv"><i></i><span data-ar="رحلتك نحو التفوق في العلوم" data-en="Your journey to science excellence">رحلتك نحو التفوق في العلوم</span></span>
+      <h1 class="rv"><span data-ar="العلوم مش حفظ،" data-en="Science isn't memorizing,">العلوم مش حفظ،</span> <em data-ar="العلوم تجربة وفهم." data-en="it's experiments and understanding.">العلوم تجربة وفهم.</em></h1>
+      <p class="lead rv" data-ar="شرح مبسط لـ Science و Combined Science و Physics مع معامل افتراضية وبنك أسئلة وتقارير متابعة لولي الأمر. كل ده في منصة واحدة سريعة على الموبايل." data-en="Clear lessons in Science, Combined Science and Physics with virtual labs, a question bank and parent progress reports. One fast platform.">شرح مبسط لـ Science و Combined Science و Physics مع معامل افتراضية وبنك أسئلة وتقارير متابعة لولي الأمر. كل ده في منصة واحدة سريعة على الموبايل.</p>
+      <div class="cta rv">
+        <a href="#courses" class="btn btn-p" data-ar="🚀 تصفّح الكورسات" data-en="🚀 Browse courses">🚀 تصفّح الكورسات</a>
+        <a href="#contact" class="btn btn-w" data-ar="💬 كلّمنا واتساب" data-en="💬 Chat on WhatsApp">💬 كلّمنا واتساب</a>
+      </div>
+      <div class="mini rv"><span data-ar="معامل افتراضية" data-en="Virtual labs">معامل افتراضية</span><span data-ar="بنك أسئلة تفاعلي" data-en="Question bank">بنك أسئلة تفاعلي</span><span data-ar="تقارير لولي الأمر" data-en="Parent reports">تقارير لولي الأمر</span></div>
+    </div>
+    <div class="portal rv" id="portal">
+      <div class="bubble" data-ar="نورت يا بطل! 💡" data-en="Welcome, champ! 💡">نورت يا بطل! 💡</div>
+      <h3 data-ar="🔑 بوابة الأبطال" data-en="🔑 Champions portal">🔑 بوابة الأبطال</h3>
+      <small data-ar="سجّل دخولك وكمّل من حيث وقفت" data-en="Log in and continue where you stopped">سجّل دخولك وكمّل من حيث وقفت</small>
+      <div class="seg" id="seg"><button class="on" data-ar="👨‍🎓 طالب" data-en="👨‍🎓 Student">👨‍🎓 طالب</button><button data-ar="👨‍👩‍👦 ولي أمر" data-en="👨‍👩‍👦 Parent">👨‍👩‍👦 ولي أمر</button></div>
+      <form id="login" novalidate>
+        <label class="f" for="ph" data-ar="📞 رقم الهاتف" data-en="📞 Phone number">📞 رقم الهاتف</label>
+        <input class="fi" id="ph" inputmode="numeric" maxlength="11" placeholder="01xxxxxxxxx" dir="ltr" style="text-align:start">
+        <label class="f" for="pw" data-ar="🔒 كلمة المرور" data-en="🔒 Password">🔒 كلمة المرور</label>
+        <input class="fi" id="pw" type="password" placeholder="••••••••" dir="ltr" style="text-align:start">
+        <button class="btn btn-p" type="submit" data-ar="يلا بينا ندخل ⬅️" data-en="Let's go ➡️">يلا بينا ندخل ⬅️</button>
+      </form>
+      <div class="who">
+        <svg viewBox="0 0 100 100"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#7c6cff"/></linearGradient></defs><rect width="100" height="100" fill="url(#g1)"/><circle cx="50" cy="38" r="17" fill="#ffe0c2"/><path d="M33 36c0-12 8-18 17-18s17 6 17 18c-5-6-10-8-17-8s-12 2-17 8z" fill="#2a1d14"/><path d="M18 100c2-22 16-34 32-34s30 12 32 34z" fill="#fff"/><circle cx="43" cy="40" r="3.2" fill="#2a1d14"/><circle cx="57" cy="40" r="3.2" fill="#2a1d14"/><path d="M43 49q7 6 14 0" stroke="#2a1d14" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+        <div><b data-ar="مستر ياسين ✓" data-en="Mr. Yassin ✓">مستر ياسين ✓</b><small data-ar="خبير Science & Physics (اسم تجريبي)" data-en="Science & Physics expert (sample name)">خبير Science & Physics (اسم تجريبي)</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stats"><div class="wrap"><div class="box rv">
+  <div class="it"><b data-n="48">0</b><span data-ar="محاضرة مسجّلة" data-en="Recorded lessons">محاضرة مسجّلة</span></div>
+  <div class="it"><b data-n="30">0</b><span data-ar="معمل افتراضي" data-en="Virtual labs">معمل افتراضي</span></div>
+  <div class="it"><b data-n="1200" data-s="+">0</b><span data-ar="سؤال في البنك" data-en="Bank questions">سؤال في البنك</span></div>
+  <div class="it"><b>24/7</b><span data-ar="دعم على واتساب" data-en="WhatsApp support">دعم على واتساب</span></div>
+</div></div></div>
+
+<section id="courses">
+  <div class="wrap">
+    <div class="head rv"><span class="chip"><i></i><span data-ar="اختار مرحلتك" data-en="Pick your stage">اختار مرحلتك</span></span>
+      <h2 data-ar="تصفّح الكورسات المتاحة" data-en="Browse available courses">تصفّح الكورسات المتاحة</h2>
+      <p data-ar="شروحات مصممة بعناية. الأسعار والأسماء هنا أمثلة للعرض." data-en="Carefully designed lessons. Prices and names are samples.">شروحات مصممة بعناية. الأسعار والأسماء هنا أمثلة للعرض.</p></div>
+    <div class="filters rv" id="filters">
+      <button class="on" data-f="all">🌟 <span data-ar="الكل" data-en="All">الكل</span></button>
+      <button data-f="sci">🔬 Science <small data-ar="ابتدائي وإعدادي" data-en="Prim & Prep">ابتدائي وإعدادي</small></button>
+      <button data-f="comb">🧬 Combined Science <small data-ar="1 ثانوي" data-en="Sec 1">1 ثانوي</small></button>
+      <button data-f="phy">⚡ Physics <small data-ar="2 و 3 ثانوي" data-en="Sec 2 & 3">2 و 3 ثانوي</small></button>
+    </div>
+    <div class="courses" id="courseGrid"></div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap">
+    <div class="head rv"><span class="chip"><i></i><span data-ar="إزاي بنشرح؟" data-en="How we teach">إزاي بنشرح؟</span></span>
+      <h2 data-ar="4 خطوات من الفهم للدرجة النهائية" data-en="4 steps from understanding to top marks">4 خطوات من الفهم للدرجة النهائية</h2>
+      <p data-ar="كل درس بيعدّي بنفس الرحلة، فتعرف إنت فين ومحتاج إيه." data-en="Every lesson follows the same path so you always know where you stand.">كل درس بيعدّي بنفس الرحلة، فتعرف إنت فين ومحتاج إيه.</p></div>
+    <div class="steps">
+      <div class="step rv"><div class="ic">🎬</div><h4 data-ar="شرح مبسط" data-en="Simple lesson">شرح مبسط</h4><p data-ar="فيديو قصير بيشرح الفكرة برسم ومثال من الحياة." data-en="A short video explains the idea with drawings and real examples.">فيديو قصير بيشرح الفكرة برسم ومثال من الحياة.</p></div>
+      <div class="step rv"><div class="ic">🧪</div><h4 data-ar="معمل افتراضي" data-en="Virtual lab">معمل افتراضي</h4><p data-ar="تجرب بنفسك وتشوف النتيجة قدامك من غير أدوات." data-en="Try it yourself and see the result without any equipment.">تجرب بنفسك وتشوف النتيجة قدامك من غير أدوات.</p></div>
+      <div class="step rv"><div class="ic">📝</div><h4 data-ar="بنك أسئلة" data-en="Question bank">بنك أسئلة</h4><p data-ar="أسئلة بتتصحح فورًا مع شرح الإجابة الصح." data-en="Questions are graded instantly with the right answer explained.">أسئلة بتتصحح فورًا مع شرح الإجابة الصح.</p></div>
+      <div class="step rv"><div class="ic">📊</div><h4 data-ar="تقرير متابعة" data-en="Progress report">تقرير متابعة</h4><p data-ar="ولي الأمر بيستلم تقرير دوري بمستواك وتقدمك." data-en="Parents get a regular report about your level and progress.">ولي الأمر بيستلم تقرير دوري بمستواك وتقدمك.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="rv">
+      <span class="chip"><i></i><span data-ar="فلسفتنا" data-en="Our philosophy">فلسفتنا</span></span>
+      <h3 style="margin-top:14px" data-ar="نتعلم لنفهم Science & Physics بطريقة ممتعة، بعيد عن الحفظ." data-en="We learn Science & Physics by understanding, not memorizing.">نتعلم لنفهم Science & Physics بطريقة ممتعة، بعيد عن الحفظ.</h3>
+      <p data-ar="مستر ياسين (اسم تجريبي) بيربط كل درس بالواقع: تجربة، رسم، وسؤال. صاحب المنصة يكتب هنا نبذة عنه وخبرته وعدد الطلبة اللي ساعدهم." data-en="Mr. Yassin (sample name) ties every lesson to real life: an experiment, a drawing and a question. The owner writes his own bio here.">مستر ياسين (اسم تجريبي) بيربط كل درس بالواقع: تجربة، رسم، وسؤال. صاحب المنصة يكتب هنا نبذة عنه وخبرته وعدد الطلبة اللي ساعدهم.</p>
+      <div class="pill"><b data-ar="أركان عمليتنا التعليمية:" data-en="Our learning pillars:">أركان عمليتنا التعليمية:</b>
+        <ul><li data-ar="معامل افتراضية وتجارب مبسطة" data-en="Virtual labs and simple experiments">معامل افتراضية وتجارب مبسطة</li><li data-ar="بنك أسئلة بيحاكي نظام الامتحانات" data-en="Exam-style question bank">بنك أسئلة بيحاكي نظام الامتحانات</li><li data-ar="تقارير دورية تتسلّم لولي الأمر" data-en="Regular parent reports">تقارير دورية تتسلّم لولي الأمر</li></ul></div>
+    </div>
+    <div class="stack rv">
+      <div class="sc one"><div class="e">⚛️</div><h4 data-ar="فيزياء وحركة وكون" data-en="Physics & motion">فيزياء وحركة وكون</h4><p data-ar="السرعة والعدسات والكهرباء والذرة برسوم متحركة." data-en="Speed, lenses, electricity and atoms with animations.">السرعة والعدسات والكهرباء والذرة برسوم متحركة.</p></div>
+      <div class="sc two"><div class="e">🧪</div><h4 data-ar="معامل كيمياء تفاعلية" data-en="Interactive chemistry labs">معامل كيمياء تفاعلية</h4><p style="color:var(--mut)" data-ar="شوف التفاعلات وموازنة المعادلات في بيئة آمنة." data-en="Watch reactions and balance equations in a safe space.">شوف التفاعلات وموازنة المعادلات في بيئة آمنة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="head rv"><h2 data-ar="آراء الطلبة (أمثلة للعرض)" data-en="Student reviews (samples)">آراء الطلبة (أمثلة للعرض)</h2></div>
+    <div class="rv-row rv">
+      <div class="rev"><div class="st">★★★★★</div><p>"الفيزياء كانت أصعب مادة عندي، دلوقتي بحل المسائل لوحدي. المعمل الافتراضي فرق معايا."</p><div class="u"><i>ل</i><div>ليلى<small>أولى ثانوي</small></div></div></div>
+      <div class="rev"><div class="st">★★★★★</div><p>"بنك الأسئلة بيصحح على طول ويشرح الغلط. وفّر عليا وقت كبير."</p><div class="u"><i>ع</i><div>عمر<small>تانية ثانوي</small></div></div></div>
+      <div class="rev"><div class="st">★★★★☆</div><p>"كولي أمر، التقرير الدوري بيطمنني على مستوى ابني من غير ما أسأل."</p><div class="u"><i>م</i><div>أم مازن<small>ولي أمر</small></div></div></div>
+      <div class="rev"><div class="st">★★★★★</div><p>"الشرح بالرسم سهّل عليا العلوم جدًا، وبقيت استنى الحصة."</p><div class="u"><i>ن</i><div>نور<small>خامسة ابتدائي</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="head rv"><h2 data-ar="أسئلة بتتسأل كتير" data-en="Frequently asked">أسئلة بتتسأل كتير</h2></div>
+    <div class="faq rv">
+      <details><summary data-ar="أشترك إزاي؟" data-en="How do I join?">أشترك إزاي؟</summary><p data-ar="دوس على زرار الواتساب أو اكتب اسمك ورقمك في صفحة التواصل، وهنرد عليك ونفعّل حسابك." data-en="Tap the WhatsApp button or send your name and number in the contact form and we'll activate your account.">دوس على زرار الواتساب أو اكتب اسمك ورقمك في صفحة التواصل، وهنرد عليك ونفعّل حسابك.</p></details>
+      <details><summary data-ar="أقدر أشوف الدرس أكتر من مرة؟" data-en="Can I rewatch lessons?">أقدر أشوف الدرس أكتر من مرة؟</summary><p data-ar="أيوه، الدروس متاحة طول فترة الاشتراك (ده نموذج تجريبي، والتفاصيل بيحددها صاحب المنصة).">أيوه، الدروس متاحة طول فترة الاشتراك (ده نموذج تجريبي، والتفاصيل بيحددها صاحب المنصة).</p></details>
+      <details><summary data-ar="ولي الأمر بيتابع إزاي؟" data-en="How do parents follow up?">ولي الأمر بيتابع إزاي؟</summary><p data-ar="من بوابة ولي الأمر وتقارير دورية على واتساب.">من بوابة ولي الأمر وتقارير دورية على واتساب.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact rv">
+      <div class="l">
+        <h3 data-ar="عايز تبدأ؟ كلّمنا دلوقتي 💬" data-en="Ready to start? Talk to us 💬">عايز تبدأ؟ كلّمنا دلوقتي 💬</h3>
+        <p data-ar="ابعت اسمك ومرحلتك وهنرد عليك على واتساب في أقرب وقت." data-en="Send your name and stage and we'll reply on WhatsApp soon.">ابعت اسمك ومرحلتك وهنرد عليك على واتساب في أقرب وقت.</p>
+        <div class="ci"><i>📞</i><span dir="ltr">01067763081</span></div>
+        <div class="ci"><i>🕒</i><span data-ar="من 4 العصر لـ 10 بالليل" data-en="4 PM to 10 PM">من 4 العصر لـ 10 بالليل</span></div>
+        <div class="ci"><i>⚡</i><span data-ar="الرد خلال ساعات" data-en="Replies within hours">الرد خلال ساعات</span></div>
+        <a class="btn btn-w" style="margin-top:12px" id="waBig" href="#" target="_blank" rel="noopener" data-ar="💬 افتح واتساب مباشرة" data-en="💬 Open WhatsApp">💬 افتح واتساب مباشرة</a>
+      </div>
+      <div class="r">
+        <form id="book" novalidate>
+          <label class="f" for="bn" data-ar="الاسم" data-en="Name">الاسم</label><input class="fi" id="bn" placeholder="اسمك">
+          <label class="f" for="bp" data-ar="رقم الواتساب" data-en="WhatsApp number">رقم الواتساب</label><input class="fi" id="bp" inputmode="tel" dir="ltr" style="text-align:start" placeholder="01xxxxxxxxx">
+          <label class="f" for="bc" data-ar="المرحلة" data-en="Stage">المرحلة</label>
+          <select class="fi" id="bc"><option>Science — ابتدائي</option><option>Science — إعدادي</option><option>Combined Science — أولى ثانوي</option><option>Physics — تانية ثانوي</option><option>Physics — تالتة ثانوي</option></select>
+          <button class="btn btn-p" style="width:100%;margin-top:16px" type="submit" data-ar="جهّز رسالة الواتساب" data-en="Prepare WhatsApp message">جهّز رسالة الواتساب</button>
+          <p style="font-size:12.5px;color:var(--mut);margin-top:10px" data-ar="ده نموذج تجريبي، مش بيسجل حاجة على سيرفر." data-en="Demo form, nothing is stored on a server.">ده نموذج تجريبي، مش بيسجل حاجة على سيرفر.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><div class="logo"><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="28" fill="#13244a"/><circle cx="50" cy="50" r="10" fill="#2dd4bf"/><ellipse cx="50" cy="50" rx="35" ry="13" fill="none" stroke="#ffb454" stroke-width="5"/><ellipse cx="50" cy="50" rx="35" ry="13" fill="none" stroke="#2dd4bf" stroke-width="5" transform="rotate(60 50 50)"/></svg><span>Naw<em>aa</em></span></div>
+        <p data-ar="منصة تعليمية لتبسيط العلوم والفيزياء. صفحة نموذجية للعرض." data-en="A learning platform that simplifies science and physics. Demo page.">منصة تعليمية لتبسيط العلوم والفيزياء. صفحة نموذجية للعرض.</p></div>
+      <div><h5 data-ar="روابط سريعة" data-en="Quick links">روابط سريعة</h5><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#courses" data-ar="الكورسات" data-en="Courses">الكورسات</a><a href="#about" data-ar="من نحن" data-en="About">من نحن</a><a href="#contact" data-ar="اتصل بنا" data-en="Contact">اتصل بنا</a></div>
+      <div><h5 data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</h5><a href="#" id="waFoot" target="_blank" rel="noopener">WhatsApp: 01067763081</a><a href="#faq" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a></div>
+    </div>
+    <div class="cp">© <span id="yr"></span> Nawaa — <span data-ar="نموذج تجريبي · صفحة واحدة · سريعة على الموبايل" data-en="Demo · single page · mobile-fast">نموذج تجريبي · صفحة واحدة · سريعة على الموبايل</span></div>
+  </div>
+</footer>
+
+<div id="wa"><a class="ball" id="waBall" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><b>1</b></a><span class="lbl" id="waLbl" data-ar="تواصل معنا واتساب" data-en="Chat with us">تواصل معنا واتساب</span></div>
+<button id="top" aria-label="top">↑</button>
+<div id="toast"></div>
+<div class="modal" id="modal"><div class="mb mw" id="mbody"></div></div>
+
+<script>
+const WA="201067763081";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let lang="ar";
+const wa=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+$("#yr").textContent=new Date().getFullYear();
+["#waBall","#waBig","#waFoot"].forEach(s=>$(s).href=wa("السلام عليكم، عايز أسأل عن المنصة والكورسات."));
+
+/* toast */
+let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2400)}
+
+/* theme */
+const themeBtn=$("#theme");
+function paintTheme(){themeBtn.textContent=document.documentElement.classList.contains("dark")?"☀️":"🌙"}
+paintTheme();
+themeBtn.onclick=()=>{document.documentElement.classList.toggle("dark");localStorage.setItem("nawaa_theme",document.documentElement.classList.contains("dark")?"dark":"light");paintTheme()};
+
+/* language */
+$("#lang").onclick=()=>{
+  lang=lang==="ar"?"en":"ar";
+  document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+  $("#lang").textContent=lang==="ar"?"EN":"ع";
+  $$("[data-ar]").forEach(e=>{e.textContent=e.dataset[lang]});
+  renderCourses();
+};
+
+/* menu */
+$("#burger").onclick=()=>$("#drawer").classList.toggle("on");
+$$("#drawer a").forEach(a=>a.onclick=()=>$("#drawer").classList.remove("on"));
+
+/* scroll: progress, header, spy, parallax, top */
+const hd=$("#hd"),bar=$("#prog i"),topb=$("#top"),syms=$$(".sym");
+const secs=["home","courses","method","about","contact"].map(id=>document.getElementById(id));
+const navs=$$("#nav a");
+let tick=false;
+function onScroll(){
+  const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  bar.style.width=(h>0?y/h*100:0)+"%";
+  hd.classList.toggle("small",y>40);
+  topb.classList.toggle("on",y>600);
+  let cur=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=i});
+  navs.forEach((a,i)=>a.classList.toggle("on",i===cur));
+  if(innerWidth>700)syms.forEach(s=>{s.style.transform="translateY("+(y*(+s.dataset.p)*-0.25)+"px)"});
+  tick=false;
+}
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+onScroll();
+topb.onclick=()=>scrollTo({top:0});
+
+/* reveal + counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);e.target.querySelectorAll("[data-n]").forEach(count)}}),{threshold:.15});
+$$(".rv").forEach((e,i)=>{e.style.transitionDelay=(i%4)*70+"ms";io.observe(e)});
+function count(el){const n=+el.dataset.n,s=el.dataset.s||"",t0=performance.now();(function f(t){const p=Math.min((t-t0)/1200,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)})(t0)}
+
+/* course art */
+function art(k){
+  const g=`<defs><radialGradient id="rg${k}" cx="50%" cy="55%"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".5"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient></defs><rect width="400" height="200" fill="url(#rg${k})"/>`;
+  if(k==="sci")return `<svg viewBox="0 0 400 200" style="direction:ltr">${g}<g transform="translate(200 105)"><circle r="12" fill="#2dd4bf"/><g fill="none" stroke="#7fe9dc" stroke-width="2"><ellipse rx="70" ry="26"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/></ellipse><ellipse rx="70" ry="26" transform="rotate(60)"><animateTransform attributeName="transform" type="rotate" from="60" to="420" dur="12s" repeatCount="indefinite"/></ellipse><ellipse rx="70" ry="26" transform="rotate(120)"><animateTransform attributeName="transform" type="rotate" from="120" to="480" dur="15s" repeatCount="indefinite"/></ellipse></g><circle r="5" fill="#ffb454" cx="70"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/></circle></g></svg>`;
+  if(k==="comb")return `<svg viewBox="0 0 400 200" style="direction:ltr">${g}<g fill="none" stroke-width="4" stroke-linecap="round"><path stroke="#2dd4bf" d="M150 20 Q250 55 150 100 T150 180"><animate attributeName="stroke-dasharray" values="0 400;400 0" dur="3s" repeatCount="indefinite"/></path><path stroke="#ffb454" d="M250 20 Q150 55 250 100 T250 180"><animate attributeName="stroke-dasharray" values="0 400;400 0" dur="3s" begin=".5s" repeatCount="indefinite"/></path></g><g stroke="#7c6cff" stroke-width="3" opacity=".8"><line x1="170" y1="40" x2="230" y2="40"/><line x1="195" y1="80" x2="205" y2="80"/><line x1="170" y1="120" x2="230" y2="120"/><line x1="195" y1="160" x2="205" y2="160"/></g></svg>`;
+  return `<svg viewBox="0 0 400 200" style="direction:ltr">${g}<g fill="none" stroke="#7fe9dc" stroke-width="3"><path d="M40 150 Q120 20 200 100 T360 60" stroke-dasharray="7 7"><animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.2s" repeatCount="indefinite"/></path></g><circle r="9" fill="#ffb454"><animateMotion dur="3.4s" repeatCount="indefinite" path="M40 150 Q120 20 200 100 T360 60"/></circle><text x="30" y="190" fill="#7fe9dc" font-size="16" font-family="monospace" opacity=".8">v = d / t</text><text x="260" y="190" fill="#b9a8ff" font-size="16" font-family="monospace" opacity=".8">F = m·a</text></svg>`;
+}
+const COURSES=[
+ {k:"sci",id:"sci1",ar:"العلوم 🔬",tag:"SCIENCE",grade:"5 ابتدائي",gradeEn:"Prim 5",t:"الصف الخامس الابتدائي",te:"Primary 5",d:"شرح الحصص بتجارب بسيطة وأسئلة بعد كل درس.",de:"Lessons with simple experiments and quizzes.",p:40,f:["16 حصة","اختبار بعد كل درس","ملخصات PDF"]},
+ {k:"sci",id:"sci2",ar:"العلوم 🔬",tag:"SCIENCE",grade:"3 إعدادي",gradeEn:"Prep 3",t:"الصف الثالث الإعدادي",te:"Prep 3",d:"منهج كامل بشرح مبسط وبنك أسئلة.",de:"Full syllabus with a question bank.",p:60,f:["20 حصة","معمل افتراضي","واجب مصحّح"]},
+ {k:"comb",id:"comb1",ar:"العلوم المتكاملة 🧬",tag:"COMBINED SCIENCE",grade:"1 ثانوي",gradeEn:"Sec 1",t:"الصف الأول الثانوي",te:"Secondary 1",d:"أحياء وكيمياء وفيزياء في كورس واحد مترابط.",de:"Biology, chemistry and physics in one course.",p:80,f:["24 حصة","مراجعة أسبوعية","امتحانات شهرية"]},
+ {k:"comb",id:"comb2",ar:"العلوم المتكاملة 🧬",tag:"COMBINED SCIENCE",grade:"1 ثانوي",gradeEn:"Sec 1",t:"مراجعة نهاية الترم",te:"Term revision",d:"مراجعة مركزة على أهم الدروس مع أسئلة امتحانات.",de:"Focused revision with exam-style questions.",p:0,f:["10 دروس","أسئلة اختيار","متابعة على واتساب"]},
+ {k:"phy",id:"phy1",ar:"الفيزياء ⚡",tag:"PHYSICS",grade:"2 ثانوي",gradeEn:"Sec 2",t:"الصف الثاني الثانوي",te:"Secondary 2",d:"قوانين ومسائل محلولة بخطوات واضحة.",de:"Laws and solved problems with clear steps.",p:90,f:["18 حصة","مسائل محلولة","ورقة قوانين"]},
+ {k:"phy",id:"phy2",ar:"الفيزياء ⚡",tag:"PHYSICS",grade:"3 ثانوي",gradeEn:"Sec 3",t:"الصف الثالث الثانوي",te:"Secondary 3",d:"مراجعة نهائية وامتحانات تجريبية على نظام الثانوية.",de:"Final revision and mock exams.",p:120,f:["22 حصة","امتحانات تجريبية","حل سنوات سابقة"]}
+];
+let filter="all";
+function renderCourses(){
+  const en=lang==="en";
+  $("#courseGrid").innerHTML=COURSES.map((c,i)=>`
+  <article class="course ${filter==="all"||filter===c.k?"":"hide"}" data-i="${i}">
+    <div class="vis"><span class="tag a">${c.tag}</span><span class="tag b">🎓 ${en?c.gradeEn:c.grade}</span>${art(c.k)}</div>
+    <h3>${en?c.te:c.t}</h3><span class="by">${en?"Mr. Yassin":"أ/ ياسين"}</span>
+    <p>${en?c.de:c.d}</p>
+    <div class="foot"><div class="price">${c.p?c.p+" <small>"+(en?"EGP":"جنيه")+"</small>":(en?"Free":"مجانًا")}</div>
+    <div class="acts"><button class="btn btn-g btn-sm" data-d="${i}">${en?"Details":"التفاصيل"}</button><a class="btn btn-p btn-sm" target="_blank" rel="noopener" href="${wa("السلام عليكم، عايز أشترك في كورس: "+c.t+" ("+c.tag+")")}">${en?"Join":"اشترك"}</a></div></div>
+  </article>`).join("");
+  $$(".course").forEach(el=>{
+    el.addEventListener("mousemove",e=>{if(innerWidth<900)return;const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-6px)`});
+    el.addEventListener("mouseleave",()=>el.style.transform="");
+  });
+  $$("[data-d]").forEach(b=>b.onclick=()=>openCourse(+b.dataset.d));
+}
+$$("#filters button").forEach(b=>b.onclick=()=>{$$("#filters button").forEach(x=>x.classList.remove("on"));b.classList.add("on");filter=b.dataset.f;renderCourses()});
+renderCourses();
+
+/* modal */
+function openCourse(i){
+  const c=COURSES[i],en=lang==="en";
+  $("#mbody").innerHTML=`<button class="mx" id="mx">✕</button><div class="vis"><span class="tag a">${c.tag}</span>${art(c.k)}</div><div class="pad"><h3>${en?c.te:c.t}</h3><p style="color:var(--mut)">${en?c.de:c.d}</p><ul>${c.f.map(x=>"<li>"+x+"</li>").join("")}</ul><p style="font-size:13px;color:var(--mut);margin-bottom:14px">${en?"Sample course for demo purposes.":"كورس تجريبي للعرض فقط."}</p><a class="btn btn-w" style="width:100%" target="_blank" rel="noopener" href="${wa("السلام عليكم، عايز أشترك في كورس: "+c.t+" ("+c.tag+")")}">💬 ${en?"Join on WhatsApp":"اشترك على واتساب"}</a></div>`;
+  $("#modal").classList.add("on");document.body.style.overflow="hidden";
+  $("#mx").onclick=closeM;
+}
+function closeM(){$("#modal").classList.remove("on");document.body.style.overflow=""}
+$("#modal").addEventListener("click",e=>{if(e.target.id==="modal")closeM()});
+addEventListener("keydown",e=>{if(e.key==="Escape")closeM()});
+
+/* portal */
+$$("#seg button").forEach(b=>b.onclick=()=>{$$("#seg button").forEach(x=>x.classList.remove("on"));b.classList.add("on")});
+$("#login").onsubmit=e=>{e.preventDefault();const p=$("#ph").value.trim();
+  if(!/^01\d{9}$/.test(p)){toast(lang==="ar"?"اكتب رقم هاتف صحيح (11 رقم)":"Enter a valid 11-digit phone");$("#ph").focus();return}
+  toast(lang==="ar"?"ده نموذج تجريبي. للاشتراك الفعلي كلّمنا واتساب 💬":"Demo only. To join, message us on WhatsApp 💬")};
+
+/* booking */
+$("#book").onsubmit=e=>{e.preventDefault();const n=$("#bn").value.trim(),p=$("#bp").value.trim(),c=$("#bc").value;
+  if(!n||!p){toast(lang==="ar"?"اكتب اسمك ورقمك الأول":"Add your name and number first");return}
+  window.open(wa("السلام عليكم،\nاسمي: "+n+"\nرقمي: "+p+"\nعايز أشترك في: "+c),"_blank");toast(lang==="ar"?"جهزتلك الرسالة على واتساب":"WhatsApp message is ready")};
+</script>
+</body>
+</html>
